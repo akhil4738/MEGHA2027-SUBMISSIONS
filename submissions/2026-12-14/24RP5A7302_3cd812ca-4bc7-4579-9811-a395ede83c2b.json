@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Anusha",
+  "studentId": "24RP5A7302",
+  "submittedAt": "2026-12-14T10:17:39.336Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1358,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "class largest{\nPublic static void main()\nscanner sc=new\nScanner(System.in:\nint n=sc.nextInt()\nint[] arr=new int[n]\nfor int(i=0,i<=n,i++)\nif (arr[i]>largest)\nint largest=largest,MIN_VALUE;\nint second=largest,MIN_VALUE\nelse{\nSystem.out.println(second);\n}\nsc.close()\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "class Matrix{\nPublic static void main(args[])\nscanner sc=new\nScanner(System.in);\nint n=sc.nextInt();\nfor(int i=0,i<=n,i++)\nSystem.out.println(\"Primary Diagonal Sum:\" + primary);\nSystem.out.println(\"Secondary Diagonal Sum:\" + Secondary);\nSystem.out.println(\"Combined Sum:\" + combined);\nsc.close();\n}    ",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "class main{\npublic static void main()\nscanner sc=new\nScanner(System.in);\nString str=sc.nextLine();\nboolean found=false;\nfor (int i=0,i<str.length();i++) \n{\nint count=0;\nfor(int j=0;j<str.length();j++)\n{\nif(str.charAt(j)){\nif (count==1){\nSystem.out.println(str.charAt(i));\nfound=true;\nbreak;\n}\n}\nif(!found){\nSystem.out.println(\"No non-repeateative\");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "3cd812ca-4bc7-4579-9811-a395ede83c2b",
+  "filePath": "submissions/2026-12-14/24RP5A7302_3cd812ca-4bc7-4579-9811-a395ede83c2b.json",
+  "serverReceivedAt": "2026-12-14T10:17:54.627Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
