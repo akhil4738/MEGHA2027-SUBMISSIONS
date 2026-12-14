@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "B.AKILA",
+  "studentId": "23RP1A7304",
+  "submittedAt": "2026-12-14T10:17:22.457Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 4,
+  "violations": 2,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2158,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import java.util.Scanner;\nclass SecondLargest {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n       int n = sc.nextInt();\n        int[] arr = new int[n];\n\n        for (int i = 0; i < n; i++)\n            arr[i] = sc.nextInt();\n\n        int largest = Integer.MIN_VALUE;\n        int second = Integer.MIN_VALUE;\n\n        for (int x : arr) {\n            if (x > largest) {\n                second = largest;\n                largest = x;\n            } else if (x > second && x != largest) {\n                second = x;\n            }\n        }\n\n        if (second == Integer.MIN_VALUE)\n            System.out.println(\"Second largest does not exist\");\n        else\n            System.out.println(\"Second largest: \" + second);\n\n        sc.close();\n    }\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "import java.util.Scanner;\nclass MatrixDiagonalSum {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int n = sc.nextInt();\n        int[][] a = new int[n][n];\n         for (int i = 0; i < n; i++)\n            for (int j = 0; j < n; j++)\n                a[i][j] = sc.nextInt();\n\n        int primary = 0, secondary = 0;\n\n        for (int i = 0; i < n; i++) {\n            primary += a[i][i];\n            secondary += a[i][n - 1 - i];\n        }\n\n        System.out.println(\"Primary diagonal sum: \" + primary);\n        System.out.println(\"Secondary diagonal sum: \" + secondary);\n        sc.close();\n    }\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java.util.Scanner;\nclass FirstNonRepeating {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        String str = sc.nextLine();\n        boolean found=false;\n\n        for (int i = 0; i < str.length(); i++) {\n            char ch=str.charAt(i);\n            int count= 0;\n\n            for (int j = 0; j < str.length(); j++) {\n                if (ch==str.charAt(j))\n                    count++;\n            }\n\n            if (count==1) {\n                System.out.println(\"First non-repeating character:\" +ch);\n                found=true;\n                break;\n            }\n        }\n         if (!found)\n            System.out.println(\"No non-repeating character found\");\n\n        sc.close();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "import java.util.Scanner;\nclass RotateArray {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int n = sc.nextInt();\n        int[] arr = new int[n];\n        for (int i = 0; i < n; i++)\n            arr[i] = sc.nextInt();\n        int k = sc.nextInt();\n        k = k % n;\n\n        int[] temp = new int[n];\n        for (int i = 0; i < n; i++)\n            temp[(i + k) % n] = arr[i];\n\n        System.out.println(\"Array after rotation:\");\n\n        for (int i = 0; i < n; i++)\n            System.out.print(temp[i] + \" \");\n\n        sc.close();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "f253986b-ed03-4b8c-b6f8-1000c4880691",
+  "filePath": "submissions/2026-12-14/23RP1A7304_f253986b-ed03-4b8c-b6f8-1000c4880691.json",
+  "serverReceivedAt": "2026-12-14T10:17:25.020Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
