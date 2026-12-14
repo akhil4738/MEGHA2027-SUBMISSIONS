@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Goura Lahari",
+  "studentId": "24RP5A0505",
+  "submittedAt": "2026-12-14T09:34:32.796Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 2,
+  "violations": 8,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2530,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "public class SecondLargest {\n     public static void main (String[] args){\n     int[] arr={10,20,5,20,15};\n     int largest=Integer .MIN_VALUE;\n     int secondLargest=Integer.MIN_VALUE;\n    for (int I=0;i<arr.length;i++;)\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "int p=0%%",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "6136d2b8-2a9a-435e-8768-c29d6396d344",
+  "filePath": "submissions/2026-12-14/24RP5A0505_6136d2b8-2a9a-435e-8768-c29d6396d344.json",
+  "serverReceivedAt": "2026-12-14T09:34:36.692Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
