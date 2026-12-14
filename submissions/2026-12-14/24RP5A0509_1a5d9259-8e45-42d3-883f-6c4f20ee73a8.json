@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Nalla Sandhya",
+  "studentId": "24RP5A0509",
+  "submittedAt": "2026-12-14T09:37:04.279Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 5,
+  "violations": 23,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2571,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "public class Main {\n    public static void main( String[]args){\n               int[] a = {5,10,20,5,8,20};\n               int max=Integer.MIN_VALUE;\n               int second=Integer.MIN_ VALUE;\n                for (int n : a) {\n                     if (n > second && n!=mac){ \n                              second = n; }\n      }\n       System.out.println(\"Second Largest: \" +second);\n   }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "\nimport java.util.Scanner;\n\nclass DiagonalSum {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        int n = sc.nextInt();\n        int[][] arr = new int[n][n];\n\n        // Read matrix elements\n        for (int i = 0; i < n; i++) {\n            for (int j = 0; j < n; j++) {\n                arr[i][j] = sc.nextInt();\n            }\n        }\n\n        int primary = 0;\n        int secondary = 0;\n\n        // Calculate diagonal sums\n        for (int i = 0; i < n; i++) {\n            primary += arr[i][i];\n            secondary += arr[i][n - 1 - i];\n        }\n\n        // Combined sum (avoid counting center twice)\n        int total = primary + secondary;\n\n        if (n % 2 != 0) {\n            total -= arr[n / 2][n / 2];\n        }\n\n        System.out.println(\"Primary Diagonal Sum: \" + primary);\n        System.out.println(\"Secondary Diagonal Sum: \" + secondary);\n        System.out.println(\"Combined Sum: \" + total);\n\n        sc.close();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "\nimport java.util.Scanner;\n\nclass FirstNonRepeating {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        System.out.println(\"Enter a string:\");\n        String str = sc.nextLine();\n\n        char result = '\\0';\n\n        // Check each character\n        for (int i = 0; i < str.length(); i++) {\n            int count = 0;\n\n            // Count character occurrences\n            for (int j = 0; j < str.length(); j++) {\n                if (str.charAt(i) == str.charAt(j)) {\n                    count++;\n                }\n            }\n\n            // First character occurring only once\n            if (count == 1) {\n                result = str.charAt(i);\n                break;\n            }\n        }\n\n        if (result != '\\0') {\n            System.out.println(result);\n        } else {\n            System.out.println(\"All characters are repeating\");\n        }\n\n        sc.close();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "\nimport java.util.Scanner;\n\nclass RotateArray {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        // Read array size\n        int n = sc.nextInt();\n\n        if (n <= 0) {\n            System.out.println(\"Invalid Array Size\");\n            return;\n        }\n\n        int[] arr = new int[n];\n\n        // Read array elements\n        for (int i = 0; i < n; i++) {\n            arr[i] = sc.nextInt();\n        }\n\n        // Read K value\n        int k = sc.nextInt();\n\n        // Handle K greater than array size\n        k = k % n;\n\n        // Rotate array to right\n        for (int i = 0; i < k; i++) {\n            int last = arr[n - 1];\n\n            for (int j = n - 1; j > 0; j--) {\n                arr[j] = arr[j - 1];\n            }\n\n            arr[0] = last;\n        }\n\n        // Print rotated array\n        for (int i = 0; i < n; i++) {\n            System.out.print(arr[i] + \" \");\n        }\n\n        sc.close();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "\nimport java.util.Scanner;\nimport java.util.Stack;\n\nclass BalancedParentheses {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n\n        // Read expression\n        String str = sc.nextLine();\n\n        Stack<Character> stack = new Stack<>();\n\n        boolean balanced = true;\n\n        // Check each character\n        for (int i = 0; i < str.length(); i++) {\n            char ch = str.charAt(i);\n\n            // Push opening brackets\n            if (ch == '(' || ch == '{' || ch == '[') {\n                stack.push(ch);\n            }\n\n            // Check closing brackets\n            else if (ch == ')' || ch == '}' || ch == ']') {\n\n                if (stack.isEmpty()) {\n                    balanced = false;\n                    break;\n                }\n\n                char top = stack.pop();\n\n                if ((ch == ')' && top != '(') ||\n                    (ch == '}' && top != '{') ||\n                    (ch == ']' && top != '[')) {\n\n                    balanced = false;\n                    break;\n                }\n            }\n        }\n\n        // Check remaining opening brackets\n        if (!stack.isEmpty()) {\n            balanced = false;\n        }\n\n        if (balanced) {\n            System.out.println(\"Balanced\");\n        } else {\n            System.out.println(\"Not Balanced\");\n        }\n\n        sc.close();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "1a5d9259-8e45-42d3-883f-6c4f20ee73a8",
+  "filePath": "submissions/2026-12-14/24RP5A0509_1a5d9259-8e45-42d3-883f-6c4f20ee73a8.json",
+  "serverReceivedAt": "2026-12-14T09:37:07.897Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
