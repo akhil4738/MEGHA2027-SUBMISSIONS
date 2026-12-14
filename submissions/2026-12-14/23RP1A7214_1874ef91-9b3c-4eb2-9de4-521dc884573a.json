@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sri Priya Hasa",
+  "studentId": "23RP1A7214",
+  "submittedAt": "2026-12-14T10:20:37.867Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 2,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1523,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import java.util.Scanner;\npublic class Second largest{\npublic static void main(Strings[] arg){\nScanner sc=new Scanner(System.in);\nsystem.out.print(\"Enter array size:\");\nint n=sc.nextInt();\nint[] arr=new Int[n];\nsystem.out.print(\"Enter array elements:\");\nfor(int i=0;i<n;i++)\n{\n  arr[i]=sc.nextInt();\n}\nint largest=Integer.MIN_VALUE;\nint second=Integer.MIN_VALUE;\nfor(int i=0;i<n;i++)\n{\nif(arr[i]>largest)\n{ \n second=largest;\n largest=arr[i];\n}\nelse if(arr[i]<largest && arr[i]>second)\n{\n second=arr[i];\n}\n}\nif(second=Integer.MIN_VALUE)\n{\nsystem.out.print(\"Second largest element does not exsists:\");\n}\nelse\n{\nsystem.out.print(\"Second largest element= + second\");\n}\nsc.close();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java.util.Scanner;\npublic class First Non-Repeating {\npublic static void main(strings[] arg){\nScanner sc=new Scanner(System.in);\nsystem.out.print(\"Enter array size:\");\nint n =sc.nextInt();\nint[] arr=new Int[n];\nsystem.out.print(\"Enter array elements:\");\nfor(int i=0;i<0;i++)\n{\narr[i]=sc.nextInt();\n}\nboolean found=false;\nfor(int i=0;i<n;i++) {\nint count=0;\nfor(int j=0;j<n;j++){\nif(arr[i]==arr[j]){\ncount++;\n}\n}\nif(count == 1)\n}\nsystem.out.println(\"First Non-Repeating Element=\"+arr[i]);\nfound=true;\nbreak;\n}\n}\nif(!found) {\nsystem.out.println(\"No non-repeating element\");\n}\nsc.close();\n}\n} \n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "1874ef91-9b3c-4eb2-9de4-521dc884573a",
+  "filePath": "submissions/2026-12-14/23RP1A7214_1874ef91-9b3c-4eb2-9de4-521dc884573a.json",
+  "serverReceivedAt": "2026-12-14T10:20:45.502Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
