@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Boeni Poojitha",
+  "studentId": "23RP1A0509",
+  "submittedAt": "2026-12-14T10:04:35.184Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 5,
+  "violations": 2,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 989,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import java.util.Scanner;\npublic static void main(String[]args)\n{\nScanner sc=new scanner(system.in);\nint n=sc.nextInt,\na[]=new int[n];\nint max=integer.min value,second=integer.min value;\nfor(int i=0;i<n;i++)\na[i]=sc.nextInt();\nSystem.out.print(second==integer.min_value\":second);\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "import java.util.Scanner;\npublic static void main(String[]args){\nScanner sc=new Scanner(system.in);\nint n=Sc.nextInt();\nint[][]a=new int[n];\nint primary=0;\nint secondary=0;\nint combined=0;\nfor(int i=0;i<n;i++){\nfor(int j=0;j<n;j++){\na[i][j]=sc.nextInt();\n}\n}\nfor (int i=0;i<n;i++){\nprimary+=a[i][j];\nsecondary+=a[i][n-1-i];\n}\ncombined=primary+secondary;\nif(n%2!=0){\ncombined-=a[n/2][n/2]:\nSystem.out.println(\"primary diagonal:\"+primary);\nSystem.out.println(\"secondary diagonal:\"+secondary);\nSystem.out.println(\"combined diagonal:\"+combined);\nsc.close()'\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java.util.Scanner;\npublic class main{\npublic static void main(String[]args){\nScanner Sc=new Scanner(system.in);\nString str=sc.nextLine();\nboolean found=false;\nfor(int i=0;i<n;i++){\nchar ch=str.charAt(i);\nint count=0;\nfor(int j=0;j<n;j++){\nif(ch==str.charAt(j)){\ncount++;\n}\n}\nif(count==1){\nSystem.out.print(\"no-repeat char found\");\n}\nsc.close();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "import java.util.Scanner;\npublic static void main(String[]args){\nScanner sc=new Scanner(system.in);\nint n=sc.nextInt();\nint[]a=new int[n];\nfor(int i=0;i<n;i++){\na[i]=sc.nextInt();\nk=k%n;\nfor(int i=0;i<k;i++){\nint last=a[n-1];\nfor(int j=n-1;j>0;j--){\na[j]=a[j-1];\n}\na[0]=last;\nfor(int i=0;i<n;i++){\nSystem.out,print(a[i]+\"\");\n}\nSc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "import java.util.Scanner;\nimport java.util.Stack;\npublic class main{\npublic Static void main(String[]args){\nScanner sc=new SCanner(system.in);\nString str=sc.nextLine();\nStack <character>stack=new Stack();\nboolean balanced=True;\nfor(int i=0;i<n;i++){\nchar(ch=='('||ch=='{'||ch='['){\nstack.push(ch);\n}\nelse if(ch==')'||ch=='}'||ch==']')\n}\nelse",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "0f54c433-2886-4508-822d-208aff63df71",
+  "filePath": "submissions/2026-12-14/23RP1A0509_0f54c433-2886-4508-822d-208aff63df71.json",
+  "serverReceivedAt": "2026-12-14T10:04:35.469Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
