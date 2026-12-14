@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Ankitha Reddy",
+  "studentId": "23RP1A7208",
+  "submittedAt": "2026-12-14T09:50:11.812Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 4,
+  "violations": 1,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1597,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import java.util.Scanner\npublic class SecondLargest {\npublic static void main(String[] args){\nScanner sc=new Scanner(\"System.in);\nSystem.out.print(\"Enter size:\");\nint n= sc.nextInt();\nint a[]=new int[n];\nSystem.ot.print(\"Enter numbers:\");\nfor(ini i=o; i<n;i++)\n{\na[i] = sc.nextint()\n}\nint largest=Integer.MIN_VALUES;\nint Second=Integer.MIN_VALUES;\nfor(x:a){\nif(x>largest){\nsecond=largest;\nlargest=x;\n} else if(x>second && x!=largest){\nsecond=x\n}\n}\nSystem.out.println(\"Second largest:\" +second)\n}\n} \n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "import java.util.Scanner;\nclass Main {\npublic static void main(String[] args){\nScanner sc=new Scanner(\"System.in);\nint n,sum=0;\nSystem.out.print(\"Enter matrix size:\");\nn=sc.nextInt();\nint a[][]=new int[n][n];\nSystem.out.printIn(\"Enter matrix elements:\");\nfor(int i=0;i<n;i++){\nfor(int j=0;j<n;j++){\na[i][j]=sc.nextInt();\n}}\nfor(int i=0;i<n;i++){\nsum=sum+a[i][j];\n}\nSystem.out.println(\"Diagonal Sum=\"+ sum);\n}\n} ",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java.util.Scanner;\npublic clss Main{\npublic static void main(String[] args){\nScanner sc=new Scanner(System.in);\nSystem.out.print(\"Enter a String:\");\nString s=sc.nextLine();\nfor(int i=0;i<s.length();i++){\nint count=0;\nfor(int j=0;j<s.length();j++){\nif(s.charAt(i)==s.charAt(j)){\ncount++;\n}}\nif(count==1){\nSystem.out.println(\"First non-repeating character:\"+s.charAt(i));\nreturn;\n}}\nSystem.out.println(\"No non-repeating character\");\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "import java.util.*;\npublic class Rotate{\npublic static void main(String[] args){\nScanner sc=new Scanner(System.in);\nSystem.out.print(\"Enter array size:\");\nint n=sc.nextInt();\nint a[]-new int[n];\nSystem.out.println(\"Enter array elements:\");\nfor(int i=o;i<n;i++)\na[i]=sc.nextInt();\nSystem.out.print(\"Enter k:\");\nint k=sc.nextInt();\nk=k%n;\nSystem.out.printin(\"Rotated array:\");\nfor(int i=n-k;i<n;i++)\nSystem.out.print(a[i]+\"\");\nfor(int i=0;i<n-k;i++)\nSystem.out.print(a[i] +\"\");\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "1859fffa-c15c-4967-b5ec-79f9226bbbd0",
+  "filePath": "submissions/2026-12-14/23RP1A7208_1859fffa-c15c-4967-b5ec-79f9226bbbd0.json",
+  "serverReceivedAt": "2026-12-14T09:50:13.601Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
