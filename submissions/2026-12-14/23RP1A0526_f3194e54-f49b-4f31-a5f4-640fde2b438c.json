@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Dasari Sowmya",
+  "studentId": "23RP1A0526",
+  "submittedAt": "2026-12-14T10:18:57.869Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 5,
+  "violations": 0,
+  "automaticSubmission": true,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 0,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import java.util.Scanner;\npublic class main {\npublic static void main (String[] args){\nScanner sc=new Scanner (System.in);\nint n=sc.nextINT();\nint[] arr=new int[n];\nSystem.out.println(\"Enter array elements:\");\nfor (int i=0;i<n;i++){\narr[i]=sc.nextInt();\n}\nint largest= Integer.MIN_VALUE;\nint second= Integer.MAX_VALUE;\nfor(int i=0;i<n;i++){\nif (arr[i]>largest){\nsecond=largest;\nlargest=arr[i];\n}\nelse if(arr[i]<largest && arr[i]>second){\nsecond=arr[i];\n}\n}\nif(second==Integer.MIN_VALUE){\nSystem.out println(\"Second largest does not exist\");\n}else{\nSystem.out println(\"Second largest=+second\");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "import java.util.Scanner;\npublic class matrix {\npublic static void main (String[] args){\nScanner sc=new Scanner (System.in);\nint n=sc.nextINT();\nint[][]a=new int[n][n];\nfor(int i=0;i<n;i++){\nfor(int j=0;m<n;j++){\na[i][j]=sc.nextInt();\n}\n}\nint primary=0, secondary=0;\nfor(int i=0;i<n;i++){\nprimary+=a[i][i];\nsecondary+=a[i][n-1-i];\n}\nint total=primary+secondary;\nif(n%2!=0){\ntotal -=a[n/2][n/2];\n}\nSystem.out.println(\"Primary Diagonal sum:\"+primary);\nSystem.out.println(\"Secondary Diagonal sum:\"+secondary);\nSystem.out.println(\"Combined Diagonal sum:\"+total);\nsc.close ();\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java.util.Scanner;\npublic class FirstNonRepeating{\npublic static void main (String[] args){\nScanner sc=new Scanner (System.in);\nint n=sc.nextINT();\nint[] arr=new int[n];\nSystem.out.println(\"Enter array elements:\");\nfor (int i=0;i<n;i++){\narr[i]=sc.nextInt();\n}\nBoolean found=false;\nfor (int i<0;i<n;i++){\nint count=0;\nfor (int j<0; j<n; j++){\nif (arr[i]==arr[j]){\ncount++;\n}\n}\nif(count==1){\nSystem.out.println(\"First Non-Repeating Element=+arr[i]);\nfound=true;\nbreak;\n}\n}\nif(!found){\nSystem.out.println(\"No Non-Repeating Element \");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "import java.util.Scanner;\npublic class k RotateByPositions{\npublic static void main (String[]args){\nScanner sc=new Scanner(System.in);\nSystem.out.println(\"Enter array size:\");\nint n=sc.nextInt();\nint[]arr= new int[n];\nfor (int i<0;i<n;i++){\narr[i]=sc.nextInt();\n}\nint k=sc.nextInt();\nk=k%n;\nfor (int i<0;i<n;i++){\nSystem.out.println(arr[i]+\" \");\n}\nfor (int i<0;i<n;i++){\nSystem.out.println(arr[i]+\" \");\n}sc.close();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "import java.util.Scanner;\npublic class BalancedParenthese {\npublic static void main (String[] args){\nScanner sc=new Scanner (System.in);\nString s=sc.nextINT();\nStack<Character>stack=new Stack<>();\nfor (int i<0;i<n;i++){\nchar ch=s.charAt(i);\nif(ch=='('||ch=='{'||ch=='['){\nstack.push(ch);\n}\nelseif(ch==')'||ch=='}'||ch=]'){",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "f3194e54-f49b-4f31-a5f4-640fde2b438c",
+  "filePath": "submissions/2026-12-14/23RP1A0526_f3194e54-f49b-4f31-a5f4-640fde2b438c.json",
+  "serverReceivedAt": "2026-12-14T10:19:01.671Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
