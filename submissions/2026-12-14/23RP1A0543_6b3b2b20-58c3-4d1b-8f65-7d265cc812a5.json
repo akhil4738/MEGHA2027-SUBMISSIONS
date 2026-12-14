@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sravani Itykyala",
+  "studentId": "23RP1A0543",
+  "submittedAt": "2026-12-14T10:00:00.530Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 5,
+  "violations": 26,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1898,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import java.util.Scanner;\npublic class SecondLargest {\npublic static void main(String[] args) {\n\nScanner sc = new Scanner(System.in);\nSystem.out.print(\"Enter array size: \");\nint n = sc.nextInt();\nint[] arr = new int[n];\nSystem.out.println(\"Enter array elements:\");\nfor (int i = 0; i < n; i++) {\narr[i] = sc.nextInt();\n}\nint largest = Integer.MIN_VALUE;\nint second = Integer.MIN_VALUE;\nfor (int i = 0; i < n; i++) {\nif (arr[i] > largest) {\nsecond = largest;\nlargest = arr[i];\n}\nelse if (arr[i] < largest && arr[i] > second) {\nsecond = arr[i]\n}\n}\n\nif (second == Integer.MIN_VALUE) {\nSystem.out.println(\"Second largest does not exist\");\n} else {\nSystem.out.println(\"Second Largest = \" + second);\n}\nsc.close();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "public class Main {\npublic static void main(String[] args) {\nint[][] arr = {\n{1, 2, 3},\n{4, 5, 6},\n{7, 8, 9}\n};\nint n = arr.length;\nint sum = 0;\nfor (int i = 0; i < n; i++) {\nsum += arr[i][i];\nsum += arr[i][n - 1 - i]\n}\nif (n % 2 != 0) {\nsum -= arr[n / 2][n / 2];\n}\nSystem.out.println(\"Diagonal Sum: \" + sum);\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java.util.Scanner;\npublic class FirstNonRepeating {\npublic static void main(String[] args) {\nScanner sc = new Scanner(System.in);\nSystem.out.print(\"Enter array size: \");\nint n = sc.nextInt();\nint[] arr = new int[n];\nSystem.out.println(\"Enter array elements:\");\nfor (int i = 0; i < n; i++) {\narr[i] = sc.nextInt();\n}\nboolean found = false;\nfor (int i = 0; i < n; i++) {\nint count = 0;\nfor (int j = 0; j < n; j++) {\nif (arr[i] == arr[j]) {\ncount++\n}\n}\nif (count == 1) System.out.println(\n\"First Non-Repeating Element = \" + arr[i]\n);\nfound = true;\nbreak;\n}\n}\nif (!found) {\nSystem.out.println(\"No non\nrepeating element\");\n}\nsc.close();\n  }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "\nimport java.util.;\nclass Main {\npublic static void main(String[] args) {\nScanner sc = new Scanner(System.in);\nint n = sc.nextInt();\nint a[] = new int[n];\nfor(int i = 0; i < n; i++) {\na[i] = sc.nextInt();\n}\nint k = sc.nextInt();\nk = k % n;\nfor(int i = 0; i < k; i++) {\nint temp = a[n - 1];\nfor(int j = n - 1; j > 0; j--) {\na[j] = a[j - 1]\n}\na[0] = temp;\n}\nfor(int i = 0; i < n; i++) {\nSystem.out.print(a[i] + \" \");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "\nimport java.util.;\nclass Main {\npublic static void main(String[] args) {\nScanner sc = new Scanner(System.in);\nString s = sc.nextLine();\nStack<Character> st = new Stack<>();\nfor(int i = 0; i < s.length(); i++) {\nchar ch = s.charAt(i);\nif(ch == '(' || ch == '{' || ch == '[') {\nst.push(ch)\n}\nelse if(ch == ')' || ch == '}' || ch == ']') {\nif(st.isEmpty()) {\nSystem.out.println(\"Not Balanced\");\nreturn;\n}\nchar top = st.pop();\nif((ch == ')' && top != '(') ||(ch == '}' && top != '{') \n(ch == ']' && top != '[')) {\nSystem.out.println(\"Not Balanced\");\nreturn;\n}\n}\nif(st.isEmpty()) {\nSystem.out.println(\"Balanced\");\n}\nelse {\nSystem.out.println(\"Not Balanced\");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "6b3b2b20-58c3-4d1b-8f65-7d265cc812a5",
+  "filePath": "submissions/2026-12-14/23RP1A0543_6b3b2b20-58c3-4d1b-8f65-7d265cc812a5.json",
+  "serverReceivedAt": "2026-12-14T10:00:03.915Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
