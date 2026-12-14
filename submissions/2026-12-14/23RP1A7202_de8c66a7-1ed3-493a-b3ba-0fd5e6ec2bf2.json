@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Akoju Bhargavi",
+  "studentId": "23RP1A7202",
+  "submittedAt": "2026-12-14T10:10:58.849Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 5,
+  "violations": 12,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 323,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "import Java.util.scanner;\npublic class main {\npublic static void main (string[]agrs{\nScanner sc=new Scanner(system\nin)\nint n=sc.nextInt()\nint[]arr=new int[n];system. out.print ln(\"enter element\")\nfor(i=0,i<n,i++)\n{\nif(arr[i]>max;\n{\nsecond =max;\nmax=arr[i];\n}\nElse if(arr [i]>second &&arr[i]<max)\ns.o.p ln (\"second largest does not exist\"):\nelse \ns.o.p ln (\"second largest =\"+second );\nsc.close();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "import java.util.scanner;\nclass Diagonal sum {\npublic static void main (string args[])\n{\nscanner sc \nint sum =0;\ns.o.p ln",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "import java util.scanner;\nclass FristNon repeating{\npublic static void main (string arg[]);\nscanner sc=new scanner(system.in);\ns.o.p ln(\"Enter a string:\");\nstring s= sn.next1.ine;\nfor(int i=0;i<s.length();i++)\n{\nint count=0;\nfor(s.char At (i)=charAt (j))\nif (count==1){\ns.o.p ln (\" frist non repeating character =\"+charAt (i));\nsc.close();\nreturn ;\n}}\ns.o.pln (\" N0 Non repeating character \");\nsc.close;\n}}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "import java.util.scanner;\nclass RotateArray{\npublic static void main (string args[])\nscanner sc=new scanner(system.in)\ns.o.pln(\"enter array size\");\nint n= sc.nextInt(),\na[]=new Int[];\nfor (int i=0;i<n,i++)\na[i]=sc.nextint()\ns.o.pln (\"enter k\");\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "import java.util..scanner;\nclass Balancedparantheses {\npublic static void main (string agrs[]){\nscanner sc=new scaner(system.in);\ns.o.p ln (\"enter expression \") ;\nstring s= sc.nextLine()\nint count=0;\nboolen valid = true;\nfor (char c=s.to changearray ()){\nif (c='(') count ++;\nelse if(c== ')'){\ncount--;\nif(<0){\nvalid =flase\nbreak;\n}\n}\n}\nif (count !=0 valid=flase ;\ns.o.p ln(\"valid ?\"Balanced \" \" not balanced\");\nsc .close();\n}}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "de8c66a7-1ed3-493a-b3ba-0fd5e6ec2bf2",
+  "filePath": "submissions/2026-12-14/23RP1A7202_de8c66a7-1ed3-493a-b3ba-0fd5e6ec2bf2.json",
+  "serverReceivedAt": "2026-12-14T10:11:22.908Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
