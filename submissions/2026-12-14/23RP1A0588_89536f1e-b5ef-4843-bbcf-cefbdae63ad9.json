@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "sadulavarsha",
+  "studentId": "23RP1A0588",
+  "submittedAt": "2026-12-14T10:16:48.098Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": true,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 0,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "public class main {\npublic static void main (string[]ARGS){\nint[]arr=(10,20,5,20,15):\nint largest=lnteger min_value:\nfor(int i=0:i<arr length:i++){\nif(arr[i]>largest){\nsecond_largest=largest:\nlargest=arr[i]:\nsecond largest=arr[i]:",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "public class main {\npublic static void main (string[] ARGS){\nint[] square matrix=\n3 \n1 2 3\n4 5 6\n7 8 9\nint calculate primary diagonal sum:\nint calculate secondary diagonal sum:\nif(both the overlap at the centre:){\nint count centre of the element only once in the combined sum:\n}{{",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "public class main {\npublic static void main(string[] ARGS){\nstring []str=(swiss):\nstr(\"char that occurs first only once:\" );\nstr(\"char_position from left to right:\");\nstr(\"displaythefirstnon_repeatingcharacter:\");\n{}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "89536f1e-b5ef-4843-bbcf-cefbdae63ad9",
+  "filePath": "submissions/2026-12-14/23RP1A0588_89536f1e-b5ef-4843-bbcf-cefbdae63ad9.json",
+  "serverReceivedAt": "2026-12-14T10:16:55.254Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
