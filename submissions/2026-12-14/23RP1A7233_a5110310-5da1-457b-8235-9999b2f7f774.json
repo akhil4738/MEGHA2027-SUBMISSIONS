@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Konda Kavya",
+  "studentId": "23RP1A7233",
+  "submittedAt": "2026-12-14T09:59:54.326Z",
+  "totalMarks": 0,
+  "maximumMarks": 50,
+  "attemptedQuestions": 5,
+  "violations": 18,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1787,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Second Largest Distinct Element",
+      "sourceCode": "class main{\n    public static void main (string[]args) {\n        int a = {10,20,5,8,20};\n\n        int max = a[0];\n        int second = a[0];  \n \n        for(i = 0; i<a.length;i++){\n            if(a[i]>max){\n                second=max;\n                max=a[i];\n            }\n        else if(a[i] > second && a[i] != max) {\n                second = a[i];\n            }\n        }\n\n        System.out.println(second);\n   }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Matrix Diagonal Sum",
+      "sourceCode": "class Main {\n    public static void main(String[] args) {\n        int a[][] = {\n            {1, 2, 3},\n            {4, 5, 6},\n            {7, 8, 9}\n        };\n\n        int sum = 0;\n\n        for(int i = 0; i < 3; i++) {\n            sum = sum + a[i][i];\n            sum = sum + a[i][2-i];\n        }\n\n        sum = sum - a[1][1];\n\n        System.out.println(sum);\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "First Non-Repeating Character",
+      "sourceCode": "class Main {\n    public static void main(String[] args) {\n        String s = \"swiss\";\n\n        for(int i = 0; i < s.length(); i++) {\n            int count = 0;\n\n            for(int j = 0; j < s.length(); j++) {\n                if(s.charAt(i) == s.charAt(j)) {\n                    count++;\n                }\n            }\n\n            if(count == 1) {\n                System.out.println(s.charAt(i));\n                break;\n            }\n        }\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA004",
+      "title": "Rotate Array by K Positions",
+      "sourceCode": "class Main {\n    public static void main(String[] args) {\n        int a[] = {1, 2, 3, 4, 5};\n        int k = 2;\n        int n = a.length;\n\n        for(int i = 0; i < k; i++) {\n            int temp = a[n-1];\n\n            for(int j = n-1; j > 0; j--) {\n                a[j] = a[j-1];\n            }\n\n            a[0] = temp;\n        }\n\n        for(int i = 0; i < n; i++) {\n            System.out.print(a[i] + \" \");\n        }\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA005",
+      "title": "Balanced Parentheses",
+      "sourceCode": "import java.util.*;\nclass Main {\n    public static void main(String[] args) {\n        String s = \"{[()]}\";\n        Stack<Character> st = new Stack<>();\n        for(int i = 0; i < s.length(); i++) {\n            char ch = s.charAt(i);\n\n            if(ch == '(' || ch == '{' || ch == '[') {\n                st.push(ch);\n            }\n            else {\n                if(st.isEmpty()) {\n                    System.out.println(\"Not Balanced\");\n                    return;\n                }\n\n                st.pop();\n            }\n        }\n\n        if(st.isEmpty())\n            System.out.println(\"Balanced\");\n        else\n            System.out.println(\"Not Balanced\");\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "a5110310-5da1-457b-8235-9999b2f7f774",
+  "filePath": "submissions/2026-12-14/23RP1A7233_a5110310-5da1-457b-8235-9999b2f7f774.json",
+  "serverReceivedAt": "2026-12-14T09:59:55.616Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
