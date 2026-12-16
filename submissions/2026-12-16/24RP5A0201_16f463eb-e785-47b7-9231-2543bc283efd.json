@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "examName": "Python Coding Examination",
+  "language": "Python",
+  "studentName": "B.srija",
+  "studentId": "24RP5A0201",
+  "submittedAt": "2026-12-16T23:57:08.031Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 8,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1477,
+  "answers": [
+    {
+      "questionId": "PY001",
+      "title": "Check Whether a Number is Prime",
+      "sourceCode": "n=int(input(\"Enter a number\"))\nfor i range(2,n):\n     if n(%i=0)\n      {\n        print(\"prime\")\n        return\n         }\n        else\n          print(\"not prime\")",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY002",
+      "title": "Reverse a Given Number",
+      "sourceCode": "n=int(input(\"enter n value\"))\nwhile(n>0):\nt=n%10\nr=r*10+t\nn=//10\nprint(r)\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY003",
+      "title": "Find the Second Largest Distinct Element",
+      "sourceCode": "n = int(input(\"Enter size:\"))\nif x>largest:\n    second=largest\n    x=largest\nelif largest >x> second:\n     second=x\nelse largest=x=second",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "16f463eb-e785-47b7-9231-2543bc283efd",
+  "filePath": "submissions/2026-12-16/24RP5A0201_16f463eb-e785-47b7-9231-2543bc283efd.json",
+  "serverReceivedAt": "2026-12-16T10:27:22.929Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
