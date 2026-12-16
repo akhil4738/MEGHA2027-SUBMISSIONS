@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "examName": "Python Coding Examination",
+  "language": "Python",
+  "studentName": "pachimatla pravalika",
+  "studentId": "24rp5a0218",
+  "submittedAt": "2026-12-16T10:12:34.998Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 2,
+  "violations": 1,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2536,
+  "answers": [
+    {
+      "questionId": "PY001",
+      "title": "Check Whether a Number is Prime",
+      "sourceCode": "n = int(input(\"enter a number :\"))\n    for i in range (2,n):\n    if (n % i ==0)\n       {\n         print(\"not prime number\")\n         return\n         }\n         (\"prime\")",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY002",
+      "title": "Reverse a Given Number",
+      "sourceCode": "n = int(input(\"enter a number\"))\n\ntemp = abs(n)\nrev = 0\nwhile temp > 0:\n     digit = temp %10\n     rev = rev *10+digit\n     temp = temp//10\n\nif n<0:\n    rev =-rev\nprint (rev)\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY003",
+      "title": "Find the Second Largest Distinct Element",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "b5949749-6923-494c-b1a5-09f7486443a1",
+  "filePath": "submissions/2026-12-16/24rp5a0218_b5949749-6923-494c-b1a5-09f7486443a1.json",
+  "serverReceivedAt": "2026-12-16T10:12:37.979Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
