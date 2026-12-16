@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "examName": "Python Coding Examination",
+  "language": "Python",
+  "studentName": "R.nissy",
+  "studentId": "23RP1A0423",
+  "submittedAt": "2026-12-16T10:14:50.968Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 1,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2391,
+  "answers": [
+    {
+      "questionId": "PY001",
+      "title": "Check Whether a Number is Prime",
+      "sourceCode": "n=int(input(\"enter n\"))\n  for i in range(2,n);\nif(n%i==0)\n      print(\"not prime\")\n  return\n       print(\"prime\")",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY002",
+      "title": "Reverse a Given Number",
+      "sourceCode": "r=o\nn=int(input(\"enter a number\"))\nwhile(n>0)\n    t=n%10\n    r=r*10+t\n    n=n//10\nprint(r)",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY003",
+      "title": "Find the Second Largest Distinct Element",
+      "sourceCode": "n=int(input())\na=list(map(int,",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "9dbf8efb-9921-4900-9946-bee833f2fc8d",
+  "filePath": "submissions/2026-12-16/23RP1A0423_9dbf8efb-9921-4900-9946-bee833f2fc8d.json",
+  "serverReceivedAt": "2026-12-16T10:14:52.957Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
