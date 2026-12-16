@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "examName": "Python Coding Examination",
+  "language": "Python",
+  "studentName": "P.Nandini",
+  "studentId": "23RP1A0422",
+  "submittedAt": "2026-12-16T10:28:49.956Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 2,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1641,
+  "answers": [
+    {
+      "questionId": "PY001",
+      "title": "Check Whether a Number is Prime",
+      "sourceCode": "num = int(input())\nif num <=1;\n     print(\"not a prime\")\nelse:\n     is a prime = true\n     for  i in range(1,int(num **0,5) +1):\n          if num % i == 0:\n             is a prime = false\n              break\n      if is prime:\n          print(\"prime\")\n      else:\n           print(\"not prime\")",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY002",
+      "title": "Reverse a Given Number",
+      "sourceCode": "n = int(input())\ns = 1\nif n<0:\n    s = -1\n    n = -n\nr = 0\nwhile n >0:\n   r = r * 10 + n % 10\n   n = n // 10\n\nprint(s * r)",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "PY003",
+      "title": "Find the Second Largest Distinct Element",
+      "sourceCode": "n = int(input())\na = list(map(int,input().split()))\n\nlargest = second = none\nfor x in a:\n    if largest is none or x > largest:\n       second + largest\nlargest = x\n     print(\"lagest x\")\nprint(number)",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "4b87aed4-1a4b-46ea-b678-4524fcfd510b",
+  "filePath": "submissions/2026-12-16/23RP1A0422_4b87aed4-1a4b-46ea-b678-4524fcfd510b.json",
+  "serverReceivedAt": "2026-12-16T10:28:22.899Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
