@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "gavvala pujitha",
+  "studentId": "23RP1A7223",
+  "submittedAt": "2026-12-17T09:49:02.179Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 3,
+  "violations": 2,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1159,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "import java.util.scanner;\nclass student\n{\nint studentId, marks1, marks2, marks3;\nstring studentName;\nstudent(int s,string n, int a, int b, int c)\n{\nstudentId = i;\nstudentName = a;\nmarks1 = a;\nmarks2 = b;\nmarks3 = c;\n}\nvoid display()\n{\nint total = marks1 + marks2 + marks3;\ndouble avg = marks1 + marks2 + marks3 /3.0;\nsystem.out.println(\"studentid:\" + studentId);\nsystem.out.println(\"studentName:\" + studentName);\nsystem.out.println(\"Total marks:\" + total);\nsystem.out.println(\"Average:\" + avg);\n}\n}\npublic static void main(string args[])\n{\nscanner sc = new scanner(system.in);\nsystem.out.print(\"Enter student Id:\");\nint s = sc.nextInt();\nsystem.out.print(\"Enter student Name:\");\nstring n = sc.nextline();\nsystem.out.print(\"Enter three subjects marks:\");\nint a = sc.nextInt();\nint b = sc.nextInt();\nint c = sc,nextInt();\nstudent s = new student(i, n, a, b, c);\ns.display();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee\n{\nint employeeId;\nstring EmployeeName;\ndouble basicSalary;\nEmployee(int Id, string name, double salary)\n{\nemployeeId = Id;\nemployeeName = name;\nbasicsalary = salary;\n}\ndouble calacilateSalary()\n{\nreturn basicSalary;\n}\nvoid display()\n{\nsystem.out.println(\"Employee Id:\" +employeeId);\nsystem.out.println(\"Name:\" + employeeName);\nsystem.out.println(\"Basic Salary:\" + basicSalary);\nsystem.ot.println(\"Final salary:\" + calculateSalary());\n}\n}\nclass Developer exytends Employee\n{\nDeveloper(int id, string name, double salary)\n{\nsuper(id, name, salary);\n}\n@override\ndouble calculateSalary()\n{\nreturn basicSalary + (basicsalary + 20 / 100);\n}\n}\nclass Manager extends Employee\n{\nManager(int id, string name, double salary)\n{\nsuper(id, name, salary);\n}\n@override\ndouble calaculateSalary()\n{\nreturn basicSalary + (basicSalary + 30 / 100) + 10000;\n}\n}\npublic class main\n{\npublic static void main(string args[])\n{\nEmployee e1 = new developer(101, \"Rahul\",30000);\nEmployee e2 = new Manager(102, \"Priya\",50000);\nsystem.out.println(\"Developer Details\");\ne1.display();\nsystem.out.println(\"\\n manager Details\");\ne2.display();\n}\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "interface Payment\n{\nvoidprocessPayment(double amount);\nvoid displayTransactionDetails();\n}\nabstract class PaymentDetails implements Payment\n{\nint transactionid;\nstring customerName;\ndouble amount,fee;\nPaymentDetails(int id, string name)\n{\ntransaction = id;\ncustomerName = name\n}\nabstract double calculateTransactionFee();\npublic void displayTransactionDetails()\n{\nsystem.out.println(\"Transaction ID:\" + transactionid);\nsystem.out.println(\"Customer:\" + customerName);\nsystem.out.println(\"TransactionFee:\" + amount);\nsystem.out.println(:FinalAmount:\" + (amount+fee));\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "de0511af-e3b4-4038-84c9-2ad207060c45",
+  "filePath": "submissions/2026-12-17/23RP1A7223_de0511af-e3b4-4038-84c9-2ad207060c45.json",
+  "serverReceivedAt": "2026-12-17T09:49:03.993Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
