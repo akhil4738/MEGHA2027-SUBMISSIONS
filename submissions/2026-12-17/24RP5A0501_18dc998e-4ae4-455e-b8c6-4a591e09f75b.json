@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Anthati Vishwaja",
+  "studentId": "24RP5A0501",
+  "submittedAt": "2026-12-17T09:31:59.021Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 6,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1599,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "import java.util.*;\nclass Student {\nint studentId,marks1,marks2,marks3;\nString studentName;\n\nStudent(int id,String name,int a,int b,int c){\nstudentId = id;\nmarks1 = a;\nmarks2 = b;\nmarks3 = c;\n}\n\nint calculateTotal() {\n return marks1 + marks2 + marks3;\n}\ndouble  calculateAverage(){\n return calculateTotal()/3.0;\n}\nvoid displayResult(){\nSystem.out.println(\"Student ID:\" + studentId);\nSystem.out.println(\"StudentNAME:\" + studentName);\nSystem.out.println(\"Total Marks:\" + calculateTotal());\nSystem.out.println(\"Average:\" + calculateAverage());\n\nif(marks1 > = 35 && marks2 > = 35 && marks3 > = 35)\n System.out.println(\"Result:FAIL\");\n}\npublic static void main(string[]args){\nStudent s = new Student(101,\"Rahul\",80,75,85);\ns.displayResult();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\n int id;\nString name;\nint salary;\n\nEmployee(int id, String name,int salary){\n this.id = id;\n this.name = name;\n this.salary = salary;\n}\n\nint calculateSalary(){\n return salary;\n}\n}\nclass Developer extends Employee {\nDeveloper(int id,String name,int salary){\n super(id,name,salary);\n}\nint calculateSalary(){\n  return salary + (salary * 20/100);\n}\n}\nclass Manager extends Employee {\n Manager(int id,String name,int salary){\n  super(id,name,salary);\n}\nint calculatesalary(){\n  return salary + (salary * 30/100) + 10000;\n}\n}\npublic class Main{\n public static void main(String[]args){\n   Employee e1 = new Developer(101,\"Rahul\",30000);\n   Employee e2 = new Manager(102,\"Priya\", 50000};\n\n   System.out.println(\"Developer: \" + e1.calaculateSalary());\n   Ststem.out.println(\"Manager: \" + e2.calaculateSalary());",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "18dc998e-4ae4-455e-b8c6-4a591e09f75b",
+  "filePath": "submissions/2026-12-17/24RP5A0501_18dc998e-4ae4-455e-b8c6-4a591e09f75b.json",
+  "serverReceivedAt": "2026-12-17T09:31:59.723Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
