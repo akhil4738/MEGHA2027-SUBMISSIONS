@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Manogna Biyya",
+  "studentId": "23RP1A7212",
+  "submittedAt": "2026-12-17T09:36:23.039Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 3,
+  "violations": 17,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1939,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "import java.util.scanner;\nclass Student {\nint rollNo,m1,m2,m3;\nString name;\nStudent(int r,String n,int a,int b,int c){\nrollNo=r;\nname=n;\nm1=a;\nm2=b;\nm3=c;\n}\nvoid display(){\nint total=m1+m2+m3;\ndouble avg=total/3.0;\nSystem.out.println(\"Roll No:\"+rollNo);\nSystem.out.println(\"Name:\"+name);\nSystem.out.println(\"Total Marks:\"+total);\nSystem.out.println(\"Average:\"+avg);\n}\n}\npublic class Main{\npublic static voin main(String[] args){\nScanner sc=new Scanner(system.in);\nSystem.out.println(\"enter roll no:\");\nint r=sc.nextInt();\nSystem.out.println(\"Enter name:\");\nString n=sc.next();\nSystem.out.println(\"enter 3 marks:\");\nint a=sc.nextInt();\nint b=sc.nextInt();\nint c=sc,nextInt();\nStudents s=new Students(r,n,a,b,c);\ns.display();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "import java.util.scanner;\nclass Employee{\ndouble salary;\nEmployee(double s){\nsalary=s;\n}\nvoid displaySalary(){\nSystem.out.println(\"Employee Salary:\"+salary:\"+salary);\n}\n}\nclass Developer Extends Employee {\nDeveloper(double s){\nsuper(s);\n}\nvoid displaySalary(){\nSystem.out.println(\"Developer salary:\"+salary);\n}\n}\nclass Manager extends Employee {\nManager(double s){\nsuper(s);\n}\nvoid displaySalary(){\nSystem.out.println(\"Manager salary:\"+salary);\n}\n}\npublic class Main{\npublic static void main(string[] args){\nScanner sc=new Scanner(system.in);\nSystem.out.println(\"enter developer salary:\");\nEmployee w1=new Developer(sc.nextDouble());\nSystem.out.println(\"enter manager salary:\");\nEmployee e2=new Manager(sc.nextDouble());\ne1.displaySalary();\ne2.displaySalary();\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "import java.util.scanner;\nclass payment {\n",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "6632af87-e6d0-46fa-a955-5989d2b1a571",
+  "filePath": "submissions/2026-12-17/23RP1A7212_6632af87-e6d0-46fa-a955-5989d2b1a571.json",
+  "serverReceivedAt": "2026-12-17T09:36:24.769Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
