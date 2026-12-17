@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Chinthakindi Ashritha",
+  "studentId": "23RP1A7309",
+  "submittedAt": "2026-12-17T09:45:45.711Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 3,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 302,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class student\n{\nvoid display()\n{\nstring name;\nint studentid,m1,m2,m3;\nstudent(studentid,studentname\ninta,intb,intc)\n{\nfor i in range(0,100):\n{\nm1=a;\nm2=b;\nm3=c;\n}\nSystem.Out.Println(\"Student ID:\"+id);\nSystem.Out.Println(\"Student name:\"+name);\nsum=a+b+c;\nSystem.Out.Println(\"Total marks:\",+sum)\naverage=sum/3;\nSystem.Out.Println(\"Average:\",+average)\n}\nvoid Result()\n{\nif(m1>=35 or m2>=35 or m3>=35):\n{\nSystem.Out.Println(\"Result:passs\")\n}\n}\n}\n}\n\npublic class main()\n{\npublic static void main(String[] args)\n{\nStudent s=new Student(101,\"Rahul\",80,75,85);\ns.display();\ns.Result();\n}\n}\n}\n\n\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee{\nint id;\nString name;\ndouble salary;\nEmployee(int id,string b,double s){\nemployeeid=id;\nname=b;\nsalary=s;\n} void calculatesalary(){\nSystem.Out.Println(\"Basic salary:\",+salary)\n}\n}\nclass Developer from Employee{\nDeveloper(int id,string c,double s){\nemployeeid=id;\nname=c;\nsalary=s;\n}void calculatesalary(){\nSystem.Out.Println\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "2ab04751-17b5-40c6-a595-8c2d0efdf416",
+  "filePath": "submissions/2026-12-17/23RP1A7309_2ab04751-17b5-40c6-a595-8c2d0efdf416.json",
+  "serverReceivedAt": "2026-12-17T09:45:48.202Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
