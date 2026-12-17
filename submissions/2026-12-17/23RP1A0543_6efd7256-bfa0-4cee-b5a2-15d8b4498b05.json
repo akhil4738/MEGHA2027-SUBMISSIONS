@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sravani Itykyala",
+  "studentId": "23RP1A0543",
+  "submittedAt": "2026-12-17T09:40:37.055Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 12,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 399,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class Student {\nint rollNo;\nString name;\nint m1, m2, m3;\nStudent(int r, String n, int a, int b, int c) {\nrollNo = r;\nname = n;\nm1 = a;\nm2 = b;\nm3 = c;\n}\nint calculateTotal() \nreturn m1 + m2 + m3;\n}\ndouble calculateAverage() {\nreturn calculateTotal() / 3.0;\n}\nvoid display()\nSystem.out.println(\"Roll Number: \" + rollNo);\n        System.out.println(\"Student Name: \" + name);\nSystem.out.println(\"Total Marks: \" + calculateTotal());\n        System.out.println(\"Average: \" + calculateAverage());\n    }\n}\n\npublic class Main {\npublic static void main(String[] args) {\nStudent s1 = new Student(101, \"Rahul\", 80, 75, 95);\ns1.display();\n}\n}\n   \n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\nString name; \ndouble basicSalary;\nEmployee(String name, double basicSalary){\nthis.basicSalary=basicSalary;\n}\ndouble calculateSalary(){\nreturn basicSalary;\n}\nvoid display (){\nSystem.out.print ln(\"Employee Name:\"+name);\nSystem.out.print Ln(\"Salary\"+calculate Salary ());\n}\n}\nclass Developer extends Employee {\nDeveloper(Stting name, double basicSalary){\nsuper (name, basicSalary);\n}\n@override\ndouble calculateSalary (){\nreturn basicSalary+(basicSalary*()0.20);\n}\n}\nclass manager extends Employee {\nManager(String name, double basic salary){\nsuper(name, basicSalary);\n@override\ndouble calculateSalary(){\nreturn basicSalary+(basicSalary*0.40);\n}\n}\npublic class main{\npublic static void main string[]args){\nScanner sc=Scanner (\"system.ln\");\nSystem.out.print(\"Enter Developer basic salary:\");\nSystem.out.print(\"Enter Developer Name:\"String dName=sc.nextLine);\nSystem.out.print(\"Enter Manager Basic Salary:\");\ndouble Salary=sc.nextDouble();\nEmployee e1=new devloper(dName dsalary);\nSystem.out.print(\"\\n--Developer Details --\") System.out.println(\"\\n--Manager Details --\");\ne3.display();\nsc.close();\n}\n}\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "6efd7256-bfa0-4cee-b5a2-15d8b4498b05",
+  "filePath": "submissions/2026-12-17/23RP1A0543_6efd7256-bfa0-4cee-b5a2-15d8b4498b05.json",
+  "serverReceivedAt": "2026-12-17T09:40:39.227Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
