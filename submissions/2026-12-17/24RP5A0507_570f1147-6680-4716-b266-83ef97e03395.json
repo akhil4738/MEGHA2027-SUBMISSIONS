@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Yamini",
+  "studentId": "24RP5A0507",
+  "submittedAt": "2026-12-17T09:20:14.521Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 12,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1814,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class student { \n    int roll no;\n    string name;\n    int m1, m2, m3;\nStudent( int r,String n, int a,int b,int c){\nroll no = r;\nname =n,\nm1 = a;\nm2 = b;\nm3 = c;\n} \nvoid display()\nint total = m1+m2+m3;\ndouble average = total÷3.0;\nsystem.out.println(\"roll number:\" +rollNo );\nsystem out.println(\"student name:\"+name)\npublic static void main(String[]args){\nstudent s = new student(101,\"Rahul\",80,75,85);\ns.display();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "interface payment{\n     void pay(double amount);\n}\nabstract class online payment implemente payment {\nSring customer name:\nonline payment (String name){\ncustomer name=name;\n}\nvoid display (){\nsystem.out.println(\"customer name:\"+ customer name);\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "570f1147-6680-4716-b266-83ef97e03395",
+  "filePath": "submissions/2026-12-17/24RP5A0507_570f1147-6680-4716-b266-83ef97e03395.json",
+  "serverReceivedAt": "2026-12-17T09:20:17.117Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
