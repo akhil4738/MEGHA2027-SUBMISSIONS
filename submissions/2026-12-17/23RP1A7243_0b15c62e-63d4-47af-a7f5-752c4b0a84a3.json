@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Nomula Lahari",
+  "studentId": "23RP1A7243",
+  "submittedAt": "2026-12-17T09:38:24.036Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 8,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1748,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class Student{\nint StudentId;\nString studentName;\nint marks1,marks2,marks3;\nStudent(int Id,String Name,int a,b,c;){\nint = StudentId;\nString = studentName;\nint = a,b,c;\nvoid display()\ntotal marks=m1+m2+m3\naverage=total/3\nsystem.out.println(\"StudentId\",+StudentId);\nsystem.out.println(\"studentName\"+studentName);\nsystem.out.println(\"marks\",+a,b,c);\nsystem.out.println(\"average\",+m1,m2,m3);\npublic static void main ( str []args){\nstudent= new student (10,\"lahari\",70,75,80);\ndisplay(s)\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee{\nint employeeId;\nString employeeName;\nfloat salary;\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "0b15c62e-63d4-47af-a7f5-752c4b0a84a3",
+  "filePath": "submissions/2026-12-17/23RP1A7243_0b15c62e-63d4-47af-a7f5-752c4b0a84a3.json",
+  "serverReceivedAt": "2026-12-17T09:38:25.787Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
