@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sravanthi",
+  "studentId": "23RP1A7333",
+  "submittedAt": "2026-12-17T09:29:47.212Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 48,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1239,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "public class Student {\n    int studentId;\n    String studentName;\n    int marks1, marks2, marks3;\n\n    public Student(int studentId, String studentName, int marks1, int marks2, int marks3) {\n        this.studentId = studentId;\n        this.studentName = studentName;\n        this.marks1 = marks1;\n        this.marks2 = marks2;\n        this.marks3 = marks3;\n    }\n\n    public int calculateTotal() {\n        return marks1 + marks2 + marks3;\n    }\n\n    public double calculateAverage() {\n        return calculateTotal();\n    }\n\n    public void displayResult() {\n        String result = (marks1 >= 35 && marks2 >= 35 && marks3 >= 35) ? \"PASS\" : \"FAIL\";\n\n        System.out.println(\"Student ID: \" + studentId);\n        System.out.println(\"Student Name: \" + studentName);\n        System.out.println(\"Total Marks: \" + total);\n        System.out.println(\"Average: \" + average);\n        System.out.println(\"Result: \" + result);\n    }\n\n    public static void main(String[] args) {\n        Student student1 = new Student(101, \"Rahul\", 80, 75, 85);\n        student1.displayResult();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\n    int employeeId;\n    String employeeName;\n    double basicSalary;\n\n    public Employee(int employeeId, String employeeName, double basicSalary) {\n        this.employeeId = employeeId;\n        this.employeeName = employeeName;\n        this.basicSalary = basicSalary;\n    }\n\n    public void displayDetails() {\n        System.out.println(\"Employee ID: \" + employeeId);\n        System.out.println(\"Name: \" + employeeName);\n        System.out.println(\"Basic Salary: \" + (int) basicSalary);\n        System.out.println(\"Final Salary: \" + (int) calculateSalary());\n    }\n}\n\nclass Developer extends Employee {\n    public Developer(int employeeId, String employeeName, double basicSalary)\n\n    @Override\n    public double calculateSalary() {\n        return basicSalary + (0.20 * basicSalary);\n    }\n}\n\nclass Manager extends Employee {\n    public Manager(int employeeId, String employeeName, double basicSalary)\n\n    @Override\n    public double calculateSalary() {\n        return basicSalary + (0.30 * basicSalary) + 10000;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Employee emp1 = new Developer(101, \"Rahul\", 30000);\n        Employee emp2 = new Manager(102, \"Priya\", 50000);\n              System.out.println(\"Developer Details\");\n        emp1.displayDetails();\n\n        System.out.println();\n   System.out.println(\"Manager Details\");\n        emp2.displayDetails();\n    }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "dcc62edc-edd8-4771-bdb8-d77e4804595a",
+  "filePath": "submissions/2026-12-17/23RP1A7333_dcc62edc-edd8-4771-bdb8-d77e4804595a.json",
+  "serverReceivedAt": "2026-12-17T09:29:50.689Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
