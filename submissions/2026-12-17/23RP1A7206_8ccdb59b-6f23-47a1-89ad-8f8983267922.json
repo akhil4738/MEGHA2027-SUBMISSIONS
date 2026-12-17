@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "ANGAL RAKSHITHA",
+  "studentId": "23RP1A7206",
+  "submittedAt": "2026-12-17T09:36:41.939Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 3,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1890,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class student {\nint a, b, c;\nstudent(int x, int y, int z) {\na = x;\nb = y;\nc = z;\n}\nvoid Display() {\nint total = a + b + c;\nsystem.out.println(\"Total: \" + total);\nsystem.out.println(\"Average: \" + total/3.0);\npublic static void main(string[] args) {\nstudent s = new student(80, 75, 85);\ns.display();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\ndouble salary = 30000;\nvoid show() {\nsystem.out.println(\"salary: \" + salary);\n}\n}\nclass Developer extends Employee {\nvoid show() {\nsystem.out.println(\"Developer: \" +(salary + 300000));\n}\n}\nclass Manager extends Employee {\nvoid show() {\nsystem.out.printl(\"Manager: \" + (salary + 50000));\n}\n}\nclass Main {\npublic static void main(string[] args) {\nEmployee e = new Developer();\ne show();\ne= new Manager();\ne.show();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "8ccdb59b-6f23-47a1-89ad-8f8983267922",
+  "filePath": "submissions/2026-12-17/23RP1A7206_8ccdb59b-6f23-47a1-89ad-8f8983267922.json",
+  "serverReceivedAt": "2026-12-17T09:36:44.116Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
