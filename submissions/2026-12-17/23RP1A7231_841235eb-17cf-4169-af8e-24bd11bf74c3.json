@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "k.Pallavi",
+  "studentId": "23RP1A7231",
+  "submittedAt": "2026-12-17T09:38:37.559Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 1,
+  "violations": 6,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2057,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class student{\nint student id:\nString name:\nint m1,m2,m3:\nStudent=(int id,String name,inta ,int b,int c){\nint=id:\nString=n:\nint = a,b,c:\nint= total:<)\n}\nvoid display()\ntotal marks=m1+m2+m3\naverage=total/3\nsystem.out.println(\"student id\",+id);\nsystem.out.println(\"name\",+n);\nsystem.out.println(\"marks\",+a,b,c);\nsystem.out.println(\"average\",+m1,m2,m3);\npublic static ki void main(str [] arg){\nstudent = new student(101,\"pallavi\",80,85,90);\ndisply(s)\n}\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "841235eb-17cf-4169-af8e-24bd11bf74c3",
+  "filePath": "submissions/2026-12-17/23RP1A7231_841235eb-17cf-4169-af8e-24bd11bf74c3.json",
+  "serverReceivedAt": "2026-12-17T09:38:42.861Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
