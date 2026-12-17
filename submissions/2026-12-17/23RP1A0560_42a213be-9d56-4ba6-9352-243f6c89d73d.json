@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Archana Malluri",
+  "studentId": "23RP1A0560",
+  "submittedAt": "2026-12-17T09:22:58.101Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 1,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2101,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class Student {\n   int studentId;\n   String studentName;\n   int marks1, marks2, marks3;\n\n   Student (int id, String name, int m1, int m2, int m3){\n   studentId =id;\n   studentName = name;\n   marks1 = m1\n   marks2 = m2\n   marks3 = m3\n}\nint calculateTotal() {\nreturn marks1 + marks2 + marks3;\n}\ndouble calculateTotal() {\n    return calculateTotal() / 3.0;\n}\nvoid displayResults() {\n   System.out.println(\"Student ID: \"+ studentId);\n   System.out.println(\"Student Name:\" + studentName);\n   System.out.println(\" Total Marks: \"+ calculateTotal());\n   System.out.prontln(\"Average: + \" calculateAverage());\n   \n   if (marks1 > = 35 && marks2 > = 35 && marks3 > = 35)\n   System.out.println(\"Results: PASS\");\n   else\n   System.out.println(\"Results: FAIL\")\n}\n\npublic static void main(String[] args) {\n    \n   Student s = new Student (101, \" Rahul\" , 80, 75, 85);\n   s.displayResults();\n}\n}\n                          \n   ",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "42a213be-9d56-4ba6-9352-243f6c89d73d",
+  "filePath": "submissions/2026-12-17/23RP1A0560_42a213be-9d56-4ba6-9352-243f6c89d73d.json",
+  "serverReceivedAt": "2026-12-17T09:22:53.442Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
