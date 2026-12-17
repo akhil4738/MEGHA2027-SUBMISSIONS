@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Dasari Sowmya",
+  "studentId": "23RP1A0526",
+  "submittedAt": "2026-12-17T09:40:37.064Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 19,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1998,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class Student {\n    String name;\n    int m1, m2, m3;\n\n    Student(String n, int a, int b, int c) {\n        name = n;\n        m1 = a;\n        m2 = b;\n        m3 = c;\n    }\n\n    void display() {\n        int total = m1 + m2 + m3;\n        double average = total / 3.0;\n\n        System.out.println(\"Name: \" + name);\n        System.out.println(\"Total Marks: \" + total);\n        System.out.println(\"Average: \" + average);\n    }\n\n    public static void main(String[] args) {\n        Student s = new Student(\"Kavya\", 80, 90, 85);\n        s.display();\n    }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\n    void salary() {\n        System.out.println(\"Employee Salary\");\n    }\n}\n\nclass Developer extends Employee {\n    void salary() {\n        System.out.println(\"Developer Salary: 40000\");\n    }\n}\n\nclass Manager extends Employee {\n    void salary() {\n        System.out.println(\"Manager Salary: 60000\");\n    }\n}\n\nclass Main {\n    public static void main(String[] args) {\n\n        Employee e;\n\n        e = new Developer();\n        e.salary();\n\n        e = new Manager();\n        e.salary();\n    }\n}\n\n\n\n   ",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "\n",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "ca1724cd-ee20-4dcf-a918-a48ab91f2ea8",
+  "filePath": "submissions/2026-12-17/23RP1A0526_ca1724cd-ee20-4dcf-a918-a48ab91f2ea8.json",
+  "serverReceivedAt": "2026-12-17T09:40:45.359Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
