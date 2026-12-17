@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "M.Sowmyasree",
+  "studentId": "23RP1A0563",
+  "submittedAt": "2026-12-17T09:55:14.097Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 3,
+  "violations": 4,
+  "automaticSubmission": true,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 0,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class Student{\nString name;\nint id;\nint marks1,marks2,marks3\n}\nStudent(String n,int r,int m1,m2,m3)//constructor\nStd name = n;\nid = r;\nmarks1 = m1;\nmarks2 = m2;\nmarks3 = m3;\nint calculateTotal() { //method to total\nreturn int marks1 + marks2 + marks3;\n}\nint calculateAverage() {  //method to avg\nreturn calculateTotal () // 3.0;\n}\nvoid displayResult(){\nSystem.Out.println(\"student Id: \"+ id);\nSystem.Out.println(\"Std name: \"+ name);\nSystem.Out.println(\"calculateTotal: \"+ calculateTotal());\nSystem.Out.println(\"calculateAverage: \" + calculateAverage());\n}\npublic statc void main(String [] agrs){\nStudent m1 = new Student(\"Rahul\", 101, 80, 70, 85)\nm1.display()\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee{\nstring name;\nint empId;\ndouble salary;\n}\nEmployee(String n,int i,double s) { //constructor\nthis.name = n;\nthis.empId = i;\nthis.salary = s;\n}\ndouble calculateSalary() {   //method\nreturn salary;\n//class1\nclass Developer extends Employee {\nDeveloper(String name,int empId,doube salary);\nsuper(name,empId,salary);\n\ndouble calculateSalary() {\nreturn Salary + (Salary * 0.2)\n}\n//class2\nclass Manager extends Employee {\nManager(String name,int empId,double Salary);\nsuper(name,empId,Salary);\n\ndouble calculateSalary() {\nreturn Salary + (Salary * 0.3)\n}\n\nclass EmployeeModule {\npublic static void main(string [] args)\nEmployee m1 = new Employee(\"Rahul\",101,30000)\nEmployee m2 = new Employee(\"Priya\",102,50000)\n//Developer Details\nSystem.Out.println(\"Employee ID: \" + empId);\nSytstem.Out.println(\"DeveloperName: \" + name);\nSystem.Out.Println(\"basic Salary: \" + Salary);\nSystem.Out.prontln(\"Final Salary: \" + calculateSalary());\n//Manager Details\nSystem.Out.println(\"Employee ID: \" +  empId);\nSystem.Out.println(\"ManagerName: \" + name);\nSytem.Out.println(\"Basic Salary: \" + Salary);\nSystem.Out.println(\"Final Salery: \" + calculateSalary());\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "interface Payment {\ndouble ProcessPayment;\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "42ce55dc-7fcf-4ea0-b798-dfe6615fc761",
+  "filePath": "submissions/2026-12-17/23RP1A0563_42ce55dc-7fcf-4ea0-b798-dfe6615fc761.json",
+  "serverReceivedAt": "2026-12-17T09:55:15.599Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
