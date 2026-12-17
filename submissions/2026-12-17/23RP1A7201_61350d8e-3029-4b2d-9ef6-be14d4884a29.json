@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Akhila",
+  "studentId": "23RP1A7201",
+  "submittedAt": "2026-12-17T09:41:54.097Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 9,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1867,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "import java.util.Scanner\nclass studentId;\nString stydentName;\nint marks1,marks2,marks3;\nStudent(int id,String name,int m1,int m2,ontm3){\nstudentId =id;\nstudentName = name;\nmarks1 = m1;\nmarks2 = m2;\nmarks3  = m3;\n}\nint calculateTotal (){\nreturn marks1 + marks2 + marks3;\n}\ndouble calculateAverage(){\nreturn calculateTotal()/3.0;\n} \nvoid displayResult(){\nSystem.out.println(\"Student ID: \"+studentId);\nSystem.out.println(\"Student Name:\"+StudentName);\nSystem.out.println(\"Total Marks:\"+calculateTotal ());\nSystem.out.println(Average:+calculateAverage());\nif(marks1>=35&&marks2 >=35&&marks3 >=35){\nSystem.out.println(\"Result:Pass\");\n}else{\nSystem.out.println(\"Result:FAIL\");\n}\n}\npublic satuc void mai(String[]args){\nStudent s = new Student(10),\"Rahul\",80,75,85);\ns.displayResult();\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\n    int employeeId;\n    String name;\n    double basicSalary;\n\n    Employee(int id, String n, double salary) {\n        employeeId = id;\n        name = n;\n        basicSalary = salary;\n    }\n\n    double calculateSalary() {\n        return basicSalary;\n    }\n\n    void displayDetails() {\n        System.out.println(\"Employee ID: \" + employeeId);\n        System.out.println(\"Name: \" + name);\n        System.out.println(\"Basic Salary: \" + basicSalary);\n        System.out.println(\"Final Salary: \" + calculateSalary());\n    }\n}\n\nclass Developer extends Employee {\n\n    Developer(int id, String n, double salary) {\n        super(id, n, salary);\n    }\n\n    @Override\n    double calculateSalary() {\n        return basicSalary + (basicSalary * 0.20);\n    }\n}\n\nclass Manager extends Employee {\n\n    Manager(int id, String n, double salary) {\n        super(id, n, salary);\n    }\n\n    @Override\n    double calculateSalary() {\n        return basicSalary + (basicSalary * 0.50);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n\n        Employee e1 = new Developer(101, \"Rahul\", 30000);\n        Employee e2 = new Manager(102, \"Priya\", 50000);\n\n        System.out.println(\"Developer Details\");\n        e1.displayDetails();\n\n        System.out.println();\n\n        System.out.println(\"Manager Details\");\n        e2.displayDetails();\n    }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "61350d8e-3029-4b2d-9ef6-be14d4884a29",
+  "filePath": "submissions/2026-12-17/23RP1A7201_61350d8e-3029-4b2d-9ef6-be14d4884a29.json",
+  "serverReceivedAt": "2026-12-17T09:41:57.820Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
