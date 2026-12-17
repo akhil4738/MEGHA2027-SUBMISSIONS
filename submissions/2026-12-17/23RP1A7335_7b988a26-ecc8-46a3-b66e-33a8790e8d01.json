@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Oggu sravanthi",
+  "studentId": "23RP1A7335",
+  "submittedAt": "2026-12-17T09:25:45.536Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 3,
+  "violations": 9,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2919,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "[17/12, 2:40 pm] Nandhini: class Student {\n    String name;\n    int m1, m2, m3;\n\n    // Parameterized Constructor\n    Student(String n, int a, int b, int c) {\n        name = n;\n        m1 = a;\n        m2 = b;\n        m3 = c;\n    }\n\n    // Calculate Total\n    int calculateTotal() {\n        return m1 + m2 + m3;\n    }\n\n    // Calculate Average\n    double calculateAverage() {\n        return calculateTotal() / 3.0;\n    }\n\n    // Display Details\n    void display() {\n        System.out.println(\"Student Name: \" + name);\n        System.out.println(\"Total Marks: \" + calculateTotal());\n        System.out.println(\"Average: \" + calculateAverage());\n    }\n\n    public static void main(String[] args) {\n        Student s = new Student(\"Anusha\", 80, 90, 70);\n        s.display();\n    }\n}\n[17/12, 2:40 pm] Nandhini: class Employee {\n    String name;\n    double salary;\n\n    Employee(String name, double salary) {\n        this.name = name;\n        this.salary = salary;\n    }\n\n    void displaySalary() {\n        System.out.println(\"Employee Name: \" + name);\n        System.out.println(\"Salary: \" + salary);\n    }\n}\n\n// Developer Class\nclass Developer extends Employee {\n\n    Developer(String name, double salary) {\n        super(name, salary);\n    }\n\n    @Override\n    void displaySalary() {\n        System.out.println(\"Developer Name: \" + name);\n        System.out.println(\"Developer Salary: \" + salary);\n        System.out.println(\"Bonus: \" + (salary * 0.10));\n    }\n}\n\n// Manager Class\nclass Manager extends Employee {\n\n    Manager(String name, double salary) {\n        super(name, salary);\n    }\n\n    @Override\n    void displaySalary() {\n        System.out.println(\"Manager Name: \" + name);\n        System.out.println(\"Manager Salary: \" + salary);\n        System.out.println(\"Bonus: \" + (salary * 0.20));\n    }\n}\n\n// Main Class\npublic class Main {\n    public static void main(String[] args) {\n\n        Employee e;\n\n        e = new Developer(\"Rahul\", 40000);\n        e.displaySalary();\n\n        System.out.println();\n\n        e = new Manager(\"Priya\", 60000);\n        e.displaySalary();\n    }\n}\n[17/12, 2:40 pm] Nandhini: // Interface\ninterface Payment {\n    void pay(double amount);\n}\n\n// Abstract Class\nabstract class OnlinePayment implements Payment {\n\n    String name;\n\n    OnlinePayment(String name) {\n        this.name = name;\n    }\n\n    abstract void paymentDetails();\n}\n\n// Credit Card Class\nclass CreditCard extends OnlinePayment {\n\n    CreditCard(String name) {\n        super(name);\n    }\n\n    @Override\n    public void pay(double amount) {\n        System.out.println(\"Credit Card Payment: \" + amount);\n    }\n\n    @Override\n    void paymentDetails() {\n        System.out.println(\"Payment Mode: Credit Card\");\n        System.out.println(\"Customer: \" + name);\n    }\n}\n\n// UPI Class\nclass UPI extends OnlinePayment {\n\n    UPI(String name) {\n        super(name);\n    }\n\n    @Override\n    public void pay(double amount) {\n        System.out.println(\"UPI Payment: \" + amount);\n    }\n\n    @Override\n    void paymentDetails() {\n        System.out.println(\"Payment Mode: UPI\");\n        System.out.println(\"Customer: \" + name);\n    }\n}\n\n// Main Class\npublic class Main {\n    public static void main(String[] args) {\n\n        OnlinePayment p;\n\n        p = new CreditCard(\"Anusha\");\n        p.paymentDetails();\n        p.pay(5000);\n\n        System.out.println();\n\n        p = new UPI(\"Anusha\");\n        p.paymentDetails();\n        p.pay(2000);\n    }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee {\n    String name;\n    double salary;\n\n    Employee(String name, double salary) {\n        this.name = name;\n        this.salary = salary;\n    }\n\n    void displaySalary() {\n        System.out.println(\"Employee Name: \" + name);\n        System.out.println(\"Salary: \" + salary);\n    }\n}\n\n// Developer Class\nclass Developer extends Employee {\n\n    Developer(String name, double salary) {\n        super(name, salary);\n    }\n\n    @Override\n    void displaySalary() {\n        System.out.println(\"Developer Name: \" + name);\n        System.out.println(\"Developer Salary: \" + salary);\n        System.out.println(\"Bonus: \" + (salary * 0.10));\n    }\n}\n\n// Manager Class\nclass Manager extends Employee {\n\n    Manager(String name, double salary) {\n        super(name, salary);\n    }\n\n    @Override\n    void displaySalary() {\n        System.out.println(\"Manager Name: \" + name);\n        System.out.println(\"Manager Salary: \" + salary);\n        System.out.println(\"Bonus: \" + (salary * 0.20));\n    }\n}\n\n// Main Class\npublic class Main {\n    public static void main(String[] args) {\n\n        Employee e;\n\n        e = new Developer(\"Rahul\", 40000);\n        e.displaySalary();\n\n        System.out.println();\n\n        e = new Manager(\"Priya\", 60000);\n        e.displaySalary();\n    }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "class Employee {\n    String name;\n    double salary;\n\n    Employee(String name, double salary) {\n        this.name = name;\n        this.salary = salary;\n    }\n\n    void displaySalary() {\n        System.out.println(\"Employee Name: \" + name);\n        System.out.println(\"Salary: \" + salary);\n    }\n}\n\n// Developer Class\nclass Developer extends Employee {\n\n    Developer(String name, double salary) {\n        super(name, salary);\n    }\n\n    @Override\n    void displaySalary() {\n        System.out.println(\"Developer Name: \" + name);\n        System.out.println(\"Developer Salary: \" + salary);\n        System.out.println(\"Bonus: \" + (salary * 0.10));\n    }\n}\n\n// Manager Class\nclass Manager extends Employee {\n\n    Manager(String name, double salary) {\n        super(name, salary);\n    }\n\n    @Override\n    void displaySalary() {\n        System.out.println(\"Manager Name: \" + name);\n        System.out.println(\"Manager Salary: \" + salary);\n        System.out.println(\"Bonus: \" + (salary * 0.20));\n    }\n}\n\n// Main Class\npublic class Main {\n    public static void main(String[] args) {\n\n        Employee e;\n\n        e = new Developer(\"Rahul\", 40000);\n        e.displaySalary();\n\n        System.out.println();\n\n        e = new Manager(\"Priya\", 60000);\n        e.displaySalary();\n    }\n}",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "7b988a26-ecc8-46a3-b66e-33a8790e8d01",
+  "filePath": "submissions/2026-12-17/23RP1A7335_7b988a26-ecc8-46a3-b66e-33a8790e8d01.json",
+  "serverReceivedAt": "2026-12-17T09:25:50.004Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
