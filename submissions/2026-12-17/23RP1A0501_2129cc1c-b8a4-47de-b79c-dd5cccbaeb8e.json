@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sneha latha Reddy",
+  "studentId": "23RP1A0501",
+  "submittedAt": "2026-12-17T09:30:21.650Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 8,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1074,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class student{\nint rollno;\nstring name;\nint m1, m2, m3;\nstudent(int r, string n, int a, int b, int c){\nrollno=r;\nname=n;\nm1=a;\nm2=b;\nm3=c;\n}\ndouble calculatorTotal(){\nreturn m1+m2+m3;\n}\ndouble calculatorAveeage(){\nreturn calculatorTotal()/3.0;\n}\nvoid display(){\nsystem. out. print(\"Rollno\"=+rollno);\nsystem. out. print (\"student Name\"=+name);\nsystem. out. print (\"Average:+calculatorAveeage()\");\nsystem. out print (\"Total:+calculatorTotal()\" );\n}\npublic class {\npublic static void main(string[] args){\nstudent s1=new student(101,\"sneha\",60,70,80);\ns1.display();\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee{\ndouble basicSalary;\nEmployee(double basicSalary){\nthis.basicSalary=basicSalary;\n}\n}\nclass Developer extends Employee{\nDeveloper(basicSalary){\nsuper(Salary);\n}\n@override\ndouble calculatorSalary(){\nreturn basicSalary+basicSalary*0.20);\n}\n}\nclass manager extends Employee {\nmanager (doubleSalary){\nsuper(Salary);\n}\n}\n@override \ndouble calculatorSalary(){\nreturn basicSalary+(basicSalary*0.30)+1000;\n}\n}\npublic class Main{\npublic static void main(sring[]args){\nEmployee e;\ne=new Developer(3000);\nsystem.out.println(\"manager Salary\"+e.calaculateSalary());\n}\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "2129cc1c-b8a4-47de-b79c-dd5cccbaeb8e",
+  "filePath": "submissions/2026-12-17/23RP1A0501_2129cc1c-b8a4-47de-b79c-dd5cccbaeb8e.json",
+  "serverReceivedAt": "2026-12-17T09:30:22.935Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
