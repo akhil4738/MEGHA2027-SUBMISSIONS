@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Manne Sandhya",
+  "studentId": "23RP1A7325",
+  "submittedAt": "2026-12-17T09:30:14.973Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 24,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2013,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "public class student {\nint studentId:\nstring studentName:\nint marks1,marks2,marks3;\npublic student(int studentId, string studentName,int marks1, int marks2,int marks3)\n{\n  this.studentId=studentId;\nthis.marks1= marks 1\nthis.marks2= marks 2\nthis.marks3= marks 3\n}\npublic int \ncalculate total(){\nreturn marks1+marks2+marks3;\n}\npublic double \nvoid calculate Average (){\naverage=total/3.0;\nsystem.out.println((\"Average:+average);\n}\n//Display Result \nvoid display Result (){\nsystem.out.println(studentId:\"+studentID);\nsystem.out.println(\"studentName:\"+studentName);\nsystem.out.println(\"Total marks:\"+Total);\nsystem.out.println(\"Average Marks:\"+average);\n}\n}\n\n   public class main{\n      public static void main(string[] args){\n      student s=new student(101, \"Sandhya\", 80, 90,70);\n      s.calculate total();\n      s.calculate average();\n      s.disolay result();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "Interface Payment {\n    void processPayment(double amount);\n    void displayTransactionDetails();\n}\n\nabstract class PaymentDetails {\n    protected int transactionId;\n    protected String customerName;\n    protected double amount;\n\n    public PaymentDetails(int transactionId, String customerName) {\n        this.transactionId = transactionId;\n        this.customerName = customerName;\n    }\n\n    public abstract double calculateTransactionFee();\n}\n\nclass CreditCardPayment extends PaymentDetails implements Payment {\n    private double fee;\n    private double finalAmount;\n\n    public CreditCardPayment(int transactionId, String customerName) {\n        super(transactionId, customerName);\n    }\n\n    @Override\n    public double calculateTransactionFee() {\n        return amount * 0.02; // 2% fee\n    }\n\n    @Override\n    public void processPayment(double amount) {\n        this.amount = amount;\n        this.fee = calculateTransactionFee();\n        this.finalAmount = this.amount + this.fee;\n    }\n\n    @Override\n    public void displayTransactionDetails() {\n        System.out.println(\"CREDIT CARD PAYMENT\");\n        System.out.println(\"Transaction ID: \" + transactionId);\n        System.out.println(\"Customer Name: \" + customerName);\n        System.out.println(\"Base Amount: \" + amount);\n        System.out.println(\"Transaction Fee (2%): \" + fee);\n        System.out.println(\"Final Amount: \" + finalAmount);\n        System.out.println(\"---------------------------------\");\n    }\n}\n\nclass UPIPayment extends PaymentDetails implements Payment {\n    private double fee;\n    private double finalAmount;\n\n    public UPIPayment(int transactionId, String customerName) {\n        super(transactionId, customerName);\n    }\n\n    @Override\n    public double calculateTransactionFee() {\n        return amount * 0.005; // 0.5% fee\n    }\n\n    @Override\n    public void processPayment(double amount) {\n        this.amount = amount;\n        this.fee = calculateTransactionFee();\n        this.finalAmount = this.amount + this.fee;\n    }\n\n    @Override\n    public void displayTransactionDetails() {\n        System.out.println(\"UPI PAYMENT\");\n        System.out.println(\"Transaction ID: \" + transactionId);\n        System.out.println(\"Customer Name: \" + customerName);\n        System.out.println(\"Base Amount: \" + amount);\n        System.out.println(\"Transaction Fee (0.5%): \" + fee);\n        System.out.println(\"Final Amount: \" + finalAmount);\n        System.out.println(\"---------------------------------\");\n    }\n}\n\npublic class OnlinePaymentSystem {\n    public static void main(String[] args) {\n        Payment payment1 = new CreditCardPayment(1001, \"Rahul\");\n        payment1.processPayment(10000);\n        payment1.displayTransactionDetails();\n\n        Payment payment2 = new UPIPayment(1002, \"Priya\");\n        payment2.processPayment(10000);\n        payment2.displayTransactionDetails();\n    }\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "9f1c90f4-701c-483e-9c4b-32853041bbac",
+  "filePath": "submissions/2026-12-17/23RP1A7325_9f1c90f4-701c-483e-9c4b-32853041bbac.json",
+  "serverReceivedAt": "2026-12-17T09:30:19.503Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
