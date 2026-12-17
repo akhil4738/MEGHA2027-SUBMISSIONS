@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Thokala Manasa Reddy",
+  "studentId": "23RP1A7346",
+  "submittedAt": "2026-12-17T09:27:39.281Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 1,
+  "violations": 11,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2724,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "class student{\nint id,m1,m2,m3;\nstring name;\nstudent(int id,string name,int m1,int m2, int m3){\nthis.id=id;\nthis.name=name;\nthis.m1=m1;\nthis.m2=m2;\nthis.m3=m3;\n}\nint calculatetotal(){\nreturn calculatetotal()/3.0;\n}\nvoid displayresult(){\nsystem.out.printIn(\"student id:\"+id);\nsystem.out.printIn(\"student name:\"+name);\nsystem.out.printIn(\"total marks:\"+calculatetotal());\nsystem.out.printIn(\"average:\"+calculateaverage());\nsystem.out.printIn(\"result:\" +\n    (m1>=35 && m2>=35 && m3>=35?\"pass:\"fail));\n} public static void main(string[]args){\nstudent s=new student(101,\"rahul\",80,75,85);\ns.displayresult();\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "b8155384-2b68-4b6d-aff3-b0ec2dd34b09",
+  "filePath": "submissions/2026-12-17/23RP1A7346_b8155384-2b68-4b6d-aff3-b0ec2dd34b09.json",
+  "serverReceivedAt": "2026-12-17T09:27:41.274Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
