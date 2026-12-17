@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sri Priya Hasa",
+  "studentId": "23RP1A7214",
+  "submittedAt": "2026-12-17T09:51:42.455Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 2009,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "import java.util.Scanner;\nclass Student{\nint roll number;\nstring name;\ndouble m1,m2,m3;\n}\nstring(int roll number,string name,double m1,double m2,double m3){\nthis.roll No=roll No; \nthis.m1=m1;\nthis.m2=m2;\nthis.m3=m3;\n}\ndouble calculate Total(){\nreturn m1+m2+m3;\ndouble calculateAverage(){\nreturn calculate Total()/3.0;\nvoid display()\nsystem.out.println(\"Roll number:\"+roll no);\nsystem.out.pritln(\"student name:\"+name);\nsystem.out.println(\"Total marks:\"+Calculate Total marks);\nsystem.out.println(\"Average Marks:\"+Calculate Average marks);\n}\nPublic class main(){\npublic static void main(string[] args){\nScanner sc =new Scanner(System.in);\nint roll No=sc.nextInt();\nString name=sc.nextline();\ndouble m1=sc.nextDouble();\ndouble m2=sc.nextDouble();\ndouble m3=sc.nextDouble();\nif(m1<0||m1 >100||m2<0||m2>100||m3<0||m2>100)\n{\nsystem.out.println(\"Invalid marks\");\n}\nelse \nstudent s=new Student(roll No,name,m1.m2,m3);\ns.display()\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "import java.util.Scanner;\nclass  Employee{\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "bf020e28-f260-445b-8bc7-a683bc83f360",
+  "filePath": "submissions/2026-12-17/23RP1A7214_bf020e28-f260-445b-8bc7-a683bc83f360.json",
+  "serverReceivedAt": "2026-12-17T09:51:46.612Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
