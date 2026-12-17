@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "R.Vaishnavi",
+  "studentId": "23RP1A7344",
+  "submittedAt": "2026-12-17T09:34:35.866Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 2,
+  "violations": 6,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 1110,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "import java.util.scanner;\nclass student{\nint studentid;\nstring student name;\nint mark1,mark2,mark3;\nstudent(string num,int mark1,int mark2,int mark3);\nthis.studentid=studentid;\nthis.studentname=studentname;\nthis.mark1=mark1\nthis.mark2=mark2\nthis.mark3=mark3\n}\npublic int calculateTotal() {\nreturn mark1 + mark2 + mark3;\n}\ndouble calculateAverage() {\nreturn calculateTotal()/3.0;\n}\nvoid displayDetails(){\nsyntax.out.println(\"Student Name:\"+name);\nsyntax.out.println(\"Total Marks:\"+totalmarks());\nsyntax.out.println(\"Average Marks:%2f%n\",calculateaverage());\n\npublic class main{\npublic static void main(string[]args){\nscanner sc =new scanner(system.in);\n     if (sc.hasnext()){\n        int id=sc.nextint();\n       student.displayresult();\n}\nsc.close();\n\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "class Employee{\nstring name;\ndouble basesalary;\nEmployee(string name,double basesalary){\nthis.name=name;\nthis.basesalary=basesalary;\n}\ndouble calculatesalary(){\nreturn basesalary;\n}\nvoid display(){\nsystem.out.print(num+\"TotalSalary:$\"+calculatesalary());\n}\n}\nclas Developer extends Empolyee{\ndouble managementAllowance;\ndouble performanceBonus;\n\nManager(string name,double basesalary,double managementAllowance,double perforamceBonus){\nsuper(name,basesalary);\nthis.managementAllowance;\nthis.performanceBonus=performanceBonus;\n}\n}\npublic class main{\npublic static void main (string[]args){\nEmployee emp1=new Developer(\"don\",60000,120000);\nEmployee emp1=new Manager(\"via\",85000,15000,10000);\nemp1.displaysalary();\nemp2.displaysalary();\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "25c1e525-73b6-41ac-932f-342ec93f8ec2",
+  "filePath": "submissions/2026-12-17/23RP1A7344_25c1e525-73b6-41ac-932f-342ec93f8ec2.json",
+  "serverReceivedAt": "2026-12-17T09:34:38.023Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
