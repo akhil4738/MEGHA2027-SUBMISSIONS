@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Rekha sree",
+  "studentId": "23RP1A0512",
+  "submittedAt": "2026-12-17T08:58:46.190Z",
+  "totalMarks": 0,
+  "maximumMarks": 45,
+  "attemptedQuestions": 0,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 60,
+  "timeRemainingSeconds": 3422,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Student Result Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Salary Management",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 15,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Online Payment Processing System",
+      "sourceCode": "",
+      "demoMarks": 0,
+      "maximumMarks": 20,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "9c83fa3a-b686-4e57-bfbe-440539bf1927",
+  "filePath": "submissions/2026-12-17/23RP1A0512_9c83fa3a-b686-4e57-bfbe-440539bf1927.json",
+  "serverReceivedAt": "2026-12-17T08:58:46.024Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
