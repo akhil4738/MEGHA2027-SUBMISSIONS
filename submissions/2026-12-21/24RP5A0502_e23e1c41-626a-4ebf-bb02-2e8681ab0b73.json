@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "D.KAVYA",
+  "studentId": "24RP5A0502",
+  "submittedAt": "2026-12-21T09:54:30.612Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 4,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 278,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java util.scanner;\npublic class main\n{\npublic static void main(string[]args)\n{\n  scanner(system.in);\n int=sc.nextint()\nint sum=0\nfor(i=0;i<n,i=j);\nfor(j=0;j<n;j++)\nint value=sc.nextint();\nif(i==j){\nsum=value;\n   }\n}\n}\nsystem.out.println(sum);\nsc.close(0);\n}\n\n\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;scanner;\nclass main\n{\npublic static void main(string[]args);\n{\nscanner(system.in);\nint n=sc.nextint();\nint[]arr=new int[n];\nfor(int i=0;i<n;i++){\n  arr[i]=sc.newint();\n}\nint k=sc.nextint();\nk=kmm;\nreverge(arr,0,n-1);\nreverse(arr,0-1);\nreverse(arr,k,n-1);\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "importjava.util.scanner;scanner;\nclass main;\n{\npublc static void main string args();\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "e23e1c41-626a-4ebf-bb02-2e8681ab0b73",
+  "filePath": "submissions/2026-12-21/24RP5A0502_e23e1c41-626a-4ebf-bb02-2e8681ab0b73.json",
+  "serverReceivedAt": "2026-12-21T09:54:32.277Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
