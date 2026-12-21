@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "B.Poojitha",
+  "studentId": "23RP1A0509",
+  "submittedAt": "2026-12-21T09:36:14.946Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 778,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner;\npublic class main{\npublic static void main(String[]args){\nScanner sc=new Scanner(system.in);\nSystem.out.println(sum);\nint n=sc.nextInt();\nint[][] a=new int[n][n];\nfor(int i=0;i<n;i++){\nfor(int j=0;j<n;j++){\na[i][j]=sc.nextInt();\n}\n}\nint sum=0;\nfor(int i=0;i<n;i++){\nsum=sum+a[i][i];\n}\nSystem.out.println(sum);\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.Scanner;\npublic static void main(String[]args){\nScanner sc=new Scanner(system.in);\nSystem.out.println(\"enter array size:\");\nint n=sc.nextInt();\nint arr[]=new int[n][n];\nfor(int i=0;i<n;i++)\nint arr[i]=sc.nextInt();\n}\nint k=sc.nextInt();\nk=%k+n\n}\nfor(int i=n-k;i<n;i++)\nSystem.out.println(arr[i]++\"\")\nfor(int i=0;i=n-k;i++)\nSystem.out.println(arr[i]++\"\")\nsc.close();\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner\npublic class SyntaxValidation{\npublic static void main(String[]args){\nString s=\"{[()]}\";\nint n=s.length();\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "71ed0beb-c5a6-4d10-9854-539491f04416",
+  "filePath": "submissions/2026-12-21/23RP1A0509_71ed0beb-c5a6-4d10-9854-539491f04416.json",
+  "serverReceivedAt": "2026-12-21T09:36:16.237Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
