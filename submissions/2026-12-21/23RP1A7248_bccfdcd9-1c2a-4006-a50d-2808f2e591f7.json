@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "R. Neha",
+  "studentId": "23RP1A7248",
+  "submittedAt": "2026-12-21T09:45:33.092Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 1065,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main(string[]args)\n{\nint i=i,j;\nint arr[]=new int(n)\nsystem.out.println(\"Enter array size\");\nscanner sc=new scanner(system.in);\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\npublic void main{\npublic static void main (string[]args)}\nscanner sc=new scanner(system.in);\nsystem.out.println(\"enter array size;\");\nint arr[]=new Int(n)\nscanner sc=new scanner(system.in);\nnextInt=arr[i][j];\nfor(i<=N<=100)}\narr[i]=sc.\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "bccfdcd9-1c2a-4006-a50d-2808f2e591f7",
+  "filePath": "submissions/2026-12-21/23RP1A7248_bccfdcd9-1c2a-4006-a50d-2808f2e591f7.json",
+  "serverReceivedAt": "2026-12-21T09:45:34.340Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
