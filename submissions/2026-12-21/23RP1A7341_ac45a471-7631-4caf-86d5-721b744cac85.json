@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "P Manasa",
+  "studentId": "23RP1A7341",
+  "submittedAt": "2026-12-21T09:47:41.671Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 5,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 324,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner;\npublic class Main\n{\npublic static void main(string[]args)\n{\nScanner(System.in);\n   int n=sc.nextInt()\n   int sum=0;\n   for(int i=0;i<n;i++){\n     for(int j=0;j<n;j++){\n       int value=sc.nextInt();\n       if(i==j){\n          sum+=value;\n       }\n      }\n    }\n    System.out.print(sum);\n    sc.close();\n   }\n }\n   \n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.Scanner;\nclass Main\n{\npublic static void main(string[]args)\n{\nScanner sc=new\nScanner(System.in);\nint n=sc.nextInt();\nint[]arr=new Int[n];\nfor(int i=0;i<n;i++){\n  arr[i]=sc.nextInt();\n}\nint k=sc.mextInt();\nk=k%n;\nreverse(arr,0,n -1);\nreverse(arr,0,k -1);\nreverse(arr,k,n, -1);\nfor(int i=0;i<n;i++)\n   System.out.print(arr[i]+\"\");\n}\nsc.close();\n}\nStatic void reverse(int[]arr,int start,int end)\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner;\nclass Main\n{\npublic static void main(string[]args)\n{\nScanner sc=new\nScannner(System.in);\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "ac45a471-7631-4caf-86d5-721b744cac85",
+  "filePath": "submissions/2026-12-21/23RP1A7341_ac45a471-7631-4caf-86d5-721b744cac85.json",
+  "serverReceivedAt": "2026-12-21T09:47:43.033Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
