@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "R.Keerthana",
+  "studentId": "23RP1A7249",
+  "submittedAt": "2026-12-21T09:47:44.542Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 1,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 572,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class main{\npublic static void main(string[]args){\nscanner sc=new scanner(system.in);\nsystem.out.println(\"enter array size:\");\nint n=sc nextInt();\nint arr[]=new int(n);\nfor(i=0,i>0,i++){\narr[i]=sc.nextInt();\n}\nint i=sc.nextInt();\nk&n;\nfor(int i=1,i<n,i++){\nsystem.out.println(arr[i]+\"\");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\npublic void main{\npublic static void main(string[]args)\n{\nsystem.out.println(\"Enter  array size:\");\nint arr[]=new int(n)\nscanner sc= new scanner(system.in);\nnextInt=arr[i][j];\nfor(i<=N<=100)\n}\narr[i]=sc.nextInt();\n}\nfor(int i=1,i<n,i++)\nsystem.out.println(\"arr[i]+\")\nsc.close()\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.scanner;\npublic void main{\npublic static void main(string[]args)}\nscanner sc=new scanner(system.in);",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "92e0db60-d18f-4e08-99ad-8cc99d196d00",
+  "filePath": "submissions/2026-12-21/23RP1A7249_92e0db60-d18f-4e08-99ad-8cc99d196d00.json",
+  "serverReceivedAt": "2026-12-21T09:47:52.225Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
