@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Appidi Shamini",
+  "studentId": "23RP1A7303",
+  "submittedAt": "2026-12-21T09:47:17.368Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 10,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 489,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner;\npublic class Main\n{\n   public static void main(strings[]args)}\n       Scanner sc = new\nScanner(System.in);\n        int n = sc.nextInt();\n        int sum = 0;\n        for (int = 0; i < n; i++){\n           for (int j = 0; j < n; j++){\n               int value = sc.nextInt();\n               if(i == j){\n                  sum += value;\n               }\n            }\n          }\n          System.out.println(sum);\n          sc.close\n   }\n}     \n\n\n\n\n\n\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner\nclass main\n{\npublic static void main(strings[]args){\n     Scanner sc = new\nScanner(System.in);\n        int n = sc.nextInt();\n        int[] arr = new int[n];\n        for(int i = 0; i < n; i++){\n           arr[i] = sc.nextInt();\n        }\n        int k = sc.nextInt();\n        k = k % n;\n        \n        reverse(arr, o, n - 1);\n        reverse(arr, o, n - 1);\n        reverse(arr, o, n - 1);\n        for(int i = 0; i < n; i++)\n \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.scanner;\nimpport java.util.stack; \npublic static main\npublic static void main(strings[]args)\n{\nScanner sc = new",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "4b724f42-4f8b-4875-b90e-8e41eaf309a2",
+  "filePath": "submissions/2026-12-21/23RP1A7303_4b724f42-4f8b-4875-b90e-8e41eaf309a2.json",
+  "serverReceivedAt": "2026-12-21T09:47:18.508Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
