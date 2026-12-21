@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Ambati vedanandana",
+  "studentId": "23RP1A7205",
+  "submittedAt": "2026-12-21T09:54:24.103Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 317,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main (srting [] args)\n{\nint i,j;\nint[] arr = new int();\nsystem.out.println(\"enter array size:\");\nscanner sc =new scanner(system.in);\nnextint[i][j]=arr[i][j];\nfor(i<=N<=100)\n{\nsystem.out.println(\"arr[i]+\");\n}\narr[i]=sc.nextInt();\nfor(int i=0<matrix[i][j]<100000)\n{\nsystem.out.println(\"arr[j]+\");\n}\n}\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\npublic class main{\npublic static void main (sring[]args)\n{\ninti,j;\nint []arr =new int(0);\nsystem.out.println(\"enter array list\");\nscanner sc=new scannner(system.in);\nfor(i=0;i<=n;i++)\n{\nsystem.out.println(\"arr[i]+\");\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.scanner;\npublic class main()\n{\npublic static void main(string[]args)\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "cc9bf131-5732-436f-8a68-94a6e586af59",
+  "filePath": "submissions/2026-12-21/23RP1A7205_cc9bf131-5732-436f-8a68-94a6e586af59.json",
+  "serverReceivedAt": "2026-12-21T09:54:25.476Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
