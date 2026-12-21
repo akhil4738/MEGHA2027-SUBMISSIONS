@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "uppala swathi",
+  "studentId": "23RP1A7255",
+  "submittedAt": "2026-12-21T09:47:44.519Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 6,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 515,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main (String[] args)\n{\nint i,j;\nint arr[]=new int(n)\nSystem.out.println(\"Enter array size:\");\nscanner sc = new scanner(System.in);\nnextInt=arr[i][j];\nfor(i<=N<=100)\n{\nSystem.out.println(\"arr[i]+\");\n}\narr[i]=sc.nextInt();\nfor(int i=0<=matrix[i][j]<=100000)\n{\nSystem.out.println(arr[j]+\");\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main (String[] args)\n{\nint i,j;\nint arr[]=new int(n);\nSystem.out.println(\"Enter array size:\");\nscanner sc=new scanner(System.in);\nnextInt=arr[i][j];\n}\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main(String[] args)\n{\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "40ce0582-5bc0-4b59-bcfd-7fdb96b3917e",
+  "filePath": "submissions/2026-12-21/23RP1A7255_40ce0582-5bc0-4b59-bcfd-7fdb96b3917e.json",
+  "serverReceivedAt": "2026-12-21T09:47:45.723Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
