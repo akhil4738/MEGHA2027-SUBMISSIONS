@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Nandini",
+  "studentId": "23RP1A7336",
+  "submittedAt": "2026-12-21T09:46:18.770Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 859,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java\nclass traffic\npublic static void main()\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java\nclass employee\npublic static void main()",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "public class main{\npublic static void main(string[]args){\nscanner sc=new scanner(sysyem.in);\nstring sc=nextline();\nchar ch=s.At(i);\nif(ch=='('|| ch=='{' chj =='['){\nstack.push(ch);\nelse if(ch==')'||ch=='}'|| ch==']'){\nif(stack.isEmpty()){\nvalid=false;\nbreak;\n}\nchar top=stack.pop();\nif((ch == ')' &&  top != '(')||\nif((ch == '}' && top!='}')||\nif((ch== ']' && top!=']')||\nvalid=false;\nbreak;\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "81dd4785-818a-475a-9530-116de506a51a",
+  "filePath": "submissions/2026-12-21/23RP1A7336_81dd4785-818a-475a-9530-116de506a51a.json",
+  "serverReceivedAt": "2026-12-21T09:46:19.939Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
