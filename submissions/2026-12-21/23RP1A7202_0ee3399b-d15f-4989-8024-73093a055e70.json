@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "AKOJU BHARGAVI",
+  "studentId": "23RP1A7202",
+  "submittedAt": "2026-12-21T09:46:32.521Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 865,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import.java.util.scanner*;\npublic class main; \npublic static void main(agrs[]);\n{\nscanner sc=new scanner(system.in)\nint vehs;\nsystem.print.out.println(\"SMART CITY TRAFFIC MONITORING SYSTEM\")\nsystem.print.out.println(\"Enter no of vehs\")\nint road1=sc.nextINT();\nsystem.print.out.println(\"enter no  vehs in road1\");\nint road2=sc.nextINT();\nsystem.print.out.println(\"enter no vehs in road2\");\nint road3=sc.nextINT();\nsystem.print.out.println(\"enter no vehs in road3\");\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import.java.util.scanner;\npublic class main;\npublic static void main(string args[])\nscanner sc=sc.nextINT();\nint n=sc.nextInt()\nint[] arr=new emply\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import.java.",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "0ee3399b-d15f-4989-8024-73093a055e70",
+  "filePath": "submissions/2026-12-21/23RP1A7202_0ee3399b-d15f-4989-8024-73093a055e70.json",
+  "serverReceivedAt": "2026-12-21T09:46:33.771Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
