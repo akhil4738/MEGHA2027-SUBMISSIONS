@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "B.Sri Ramya Teja",
+  "studentId": "23RP1A7215",
+  "submittedAt": "2026-12-21T09:52:27.361Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 243,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner;\npublic class main{\npublic static void main(string[] args) {\nint i,j;\nint[] arr=new int()\nsystem.out.print(\"Enter array size:\");\nScanner sc=new Scanner(System.in);\nnextInt=arr[i][j];\nfor(i<=N<=100) {\nsystem.out.println(\"arr[i]+\");\n}\narr[i]=sc.nextInt();\nfor(int i=0<matrix[i][j]<100000)\n{\nsystem.out.println(\"arr[j]+\");\n}\n}\n\n\n\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.Scanner;\npublic class main{\npublic static void main(string[] args){\nint i,j;\nint []arr=new int(0);\nSystem.out.print(\"Enter array size:\");\nScanner sc =new Scanner(System.in);\n\n}\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner;\npublic class main{\npublic static void main(string[] args) {\nScanner sc=new Scanner(System.in);\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "4f1b9aff-dea7-4652-8738-bf1a74d0239a",
+  "filePath": "submissions/2026-12-21/23RP1A7215_4f1b9aff-dea7-4652-8738-bf1a74d0239a.json",
+  "serverReceivedAt": "2026-12-21T09:52:28.685Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
