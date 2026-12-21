@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "j lavanya",
+  "studentId": "24RP5A0506",
+  "submittedAt": "2026-12-21T09:53:19.205Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 325,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main(strng[]args)\n{\nscanner (system.in);\nint n=sc.nextint()\nint sum=0;\nfor(int i=0;i<n,i=j);\nfor(j=0;j<n;j++)\nint value=sc.nextint();\nif(i==j);\nsum=value;\n}\n}\n}\nsystem.out.print(sum);\nsc.close();\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;scanner;\nclass main\n{\npublic static void main(string[]args)\n{\nscanner sc=new\nscanner(system.in);\nint n=sc.nextint();\nint[]arr=new int[n];\nfor(int i=o;i<n;i++){\n    arr[i]=sc.newint();\n}\nint k=sc.nextint();\nk=kmn;\nreverse(arr,0,n -1);\nreverse(arr,0,-1);\nreverse(arr,k,n,-1);\n}\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java util.scanner;scanner;\npublic class void main();\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "f5a73699-b0a3-4c0a-9133-139c58e82683",
+  "filePath": "submissions/2026-12-21/24RP5A0506_f5a73699-b0a3-4c0a-9133-139c58e82683.json",
+  "serverReceivedAt": "2026-12-21T09:53:20.445Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
