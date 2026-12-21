@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Maragoni Harini",
+  "studentId": "23RP1A0565",
+  "submittedAt": "2026-12-21T09:39:00.910Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 1399,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java,util.Scanner\npublic class main{\npublic static void main(String[]args){\nScanner sc=new scanner(System.in);\nint n=sc.nextint();\nint sum=0;\n for (int i=0;i<n;i++){\nfor (int j=0;j<n;j++){\nmatrix[i][j]=sc.nextint();\n}\n}\nfor(int i=0;i<n;i++)\nsum+=matrix[i][i];\n}\nSystem.out.print(sum)\nsc.close();\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.Scanner;\npublic class mani()\npublic Static void main(String[]args);\nScanner sc=new Scanner(System.in);\nint n=sc.nextint();\nint[]arr=new int(n);\nfor (int i=0;i<n;i++){\narr[i]=sc.next",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner\npublic class main()\npublic static void main(String[]arg);\nscanner sc=new Scanner(System.in)\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "5d7f3b1a-5713-423b-984a-70b5a2407633",
+  "filePath": "submissions/2026-12-21/23RP1A0565_5d7f3b1a-5713-423b-984a-70b5a2407633.json",
+  "serverReceivedAt": "2026-12-21T09:39:02.841Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
