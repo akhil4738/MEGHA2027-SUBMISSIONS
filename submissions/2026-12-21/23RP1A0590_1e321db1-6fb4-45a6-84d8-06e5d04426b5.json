@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Sampathi Navya",
+  "studentId": "23RP1A0590",
+  "submittedAt": "2026-12-21T09:44:15.096Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 564,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.*;\npublic class Main{\npublic static void main(string [] args){\nscanner=new scanner(system.in);\nint n=sc.nextInt():\nint sum=0;\nfor (int i=o;i<n;i++){\nfor (int j=0;j<n;j++){\nint x=sc.nextInt();\nsum+=x;\n}\n}\n}\nsystem.out.print/n(sum);\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.*;\npublic class Main{\npulic static void main (string args[])\nscanner=new scanner(system.in)",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.*;\npublic class main{\npublic static void main(string args[]){\nscanner=new scanner(system.in)\nstring s=sc.nextLine();\nstack<character>st=new stack=='{')\nfor (char c:s.toCharArray()){\nif (c=='('||c==\\'['||c=='{')\nsystem.out.print/n(\"invalid\"):\nreturn;\n}\nchar x=st.pop():\n{\nsystem.out.print\\n(\"valid\");\nreturn;\n}\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "1e321db1-6fb4-45a6-84d8-06e5d04426b5",
+  "filePath": "submissions/2026-12-21/23RP1A0590_1e321db1-6fb4-45a6-84d8-06e5d04426b5.json",
+  "serverReceivedAt": "2026-12-21T09:44:16.353Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
