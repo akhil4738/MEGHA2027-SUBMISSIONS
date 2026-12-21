@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Angal Rakshitha",
+  "studentId": "23RP1A7206",
+  "submittedAt": "2026-12-21T09:43:15.294Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 0,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 852,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner\npublic class main()\npublic static void main(string[] args) {\nScanner sc = new scanner(system.in)\nint n = sc.nextInt();\nint [][] matrix = new int[n][n];\nfor(i = 0;i < n;i++) {\nfor(j = 0;j < n;j++) {\nmatrix[i][j] = sc.nextInt();\n}\n}\nint sum = 0;\nfor(int i = 0;i < n;i++) {\nsum += matrix[i][j];\n}\nsystem.out.println(sum);\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.Scanner\npublic class main {\npublic static void main(string[] args) {\nScanner sc = new Scanner(system.in)\nint n = sc.nextInt()\nint[] arr newInt(n);\nfor(i = n-k;i < n;i++) {\narr[i] = sc.nextInt();\n}\nint k = sc.nextInt()\nk = k%n;\nfor(int i = n-k;i<n;i++) {\nsystem.out.println(arr[i] + \"\");\n}\nfor(i = 0;i < n-k;i++){\nsystem.out.println(arr[i] + \"\");\n}\n}\n}",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner\npubilc class main()\npublic static void main(string[] args) {",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "ef0ff307-51c0-4d37-80d5-772f7f5f81a1",
+  "filePath": "submissions/2026-12-21/23RP1A7206_ef0ff307-51c0-4d37-80d5-772f7f5f81a1.json",
+  "serverReceivedAt": "2026-12-21T09:43:16.695Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
