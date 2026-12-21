@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Gangadhara Soumya Sri",
+  "studentId": "24RP5A0503",
+  "submittedAt": "2026-12-21T09:50:41.145Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 3,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 590,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner.io*;\nimport java.util.Scanner,\npublic class Min{\npublic static void main(String[]args)\n{\nScanner(system.in):\nint n = sc.nextInt()\nint sum = 0;\n  for(int i=0,i<n,i++)\n    for(int j=0,j<n,j++)\n    int value=sc.nextInt():\n    if(i==j){\n      sum=value;\n     }\n  }\n}\nsystem.out.primtln(sum);\nsc.close();\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\nclass main\n{\npublic static void main(String[]args)\n{\nScanner(system.in);\nint n= sc.nextInt();\nint[]arr= new Int[n];\nfor(int i=0;i<o;i++)\n  arr[i]=sc.nextInt();\n}\nint k=sc.nextInt();\nk=k%0;\nreverse(arr,0,n,-1):\nreverse(arr,0,n,-1):\nreverse(arr,0,n,-1):\n for (int i=o,i<n,i+++\"\")\nsystem.out.println(arr[\"\"])\n}\nsc.close();\n{\nstatic void verseint[]arr,int start,int end;\n \n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import.java.util.scanner;\nclass main\n{\nstatc void  main(String args[])\nclass int = new class ()\n1<s.length().0\n}\n}\n ",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "f5aa337c-821e-4ccc-9758-f4a40fd9e8b5",
+  "filePath": "submissions/2026-12-21/24RP5A0503_f5aa337c-821e-4ccc-9758-f4a40fd9e8b5.json",
+  "serverReceivedAt": "2026-12-21T09:50:42.378Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
