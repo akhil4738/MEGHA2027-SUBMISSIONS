@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "kayala meghana",
+  "studentId": "23RP1A0551",
+  "submittedAt": "2026-12-21T09:48:01.424Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 8,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 441,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static main(string[]args)\n{\nscanner(system.in);\n   int n=sc.nextint()\n   int sum=0;\n   for(i=0;i<n;i=j)\n     for(j=0;j<n;j++)\n        int value=sc.nextint();\n          if(i==j)\n             {\n               sum=value;\n              }\n        }\n }\nsystem.out.print(sum)\n   ",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\npublic static void main(string[]args)\n{\nscanner(system.in);\nint n= sc.nextInt();\nint[[]arr=new Int[n];\nfor(int i=0;i<0;i++){\n   arr[i]=sc.nextInt();\n}\nint k=sc.nextInt();\nk=k%n;\nreverse(arr,0,n-1);\nreverse(arr,0,k-1);\nreverse(arr,n,k,-1);\nfor(int i=0;i<0;i++);\nsystem.out.print(arr[i]+\"\");\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.scanner;\npublic class main\n{\nS={},[],()\n}\nsystem.out.print(valid)\npublic class main\n{\nS={,},(,),{,}\n}\nsystem.out.print(invalid)\n\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "88a3636e-fc7c-4a46-b8bd-15f0d73fd130",
+  "filePath": "submissions/2026-12-21/23RP1A0551_88a3636e-fc7c-4a46-b8bd-15f0d73fd130.json",
+  "serverReceivedAt": "2026-12-21T09:48:02.549Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
