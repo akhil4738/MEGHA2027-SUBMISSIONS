@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Erra Keerthana",
+  "studentId": "23RP1A7221",
+  "submittedAt": "2026-12-21T09:56:21.049Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 20,
+  "automaticSubmission": true,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 0,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner;\npublic class main\n{\npublic static void main(String[] args)\n{\nScanner sc = new Scanner(System.in);\nint n = sc.nextInt();\nint sum = 0;\nint[][] a = new int[n][n];\nfor(int i=0; i<n; i++)\n{\nfor(int j=0; j<n; j++)\n{\na[i][j] = sc.nextInt();\n}\n}\nfor(int i=0; i<n; i++){\nsum = sum + a[i][i];\n}\nSystem.out.println(sum);\nsc.close();\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.Scanner;\npublic class Main{\npublic static void main(String[] args)\n{\nScanner sc = new Scanner(System.in);\nint n = sc.nextInt();\nint[] a = new int[n];\nfor(int i=0; i<n; i++){\na[i] = sc.nextInt();\n}\nint k = sc.nextInt();\nk = k % n;\nfor(int i = n-k; i<n; i++){\nSystem.out.println(a[i] + \" \");\n}\nfor(int i=0; i<n-k; i++){\nSystem.out.println(a[i] + \" \");\n}\nsc.close();\n}\n}\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner;\nimport java,util.Stack;\npublic class Main\n{\npublic static void main(String[] args)\n{\nScanner sc = new Scanner(System.in);\nString s = sc.nextLine();\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "f859e613-b200-4bf6-ba1e-601939338055",
+  "filePath": "submissions/2026-12-21/23RP1A7221_f859e613-b200-4bf6-ba1e-601939338055.json",
+  "serverReceivedAt": "2026-12-21T09:56:22.400Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
