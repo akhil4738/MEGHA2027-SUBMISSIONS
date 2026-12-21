@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "Maharshini",
+  "studentId": "23RP1A7327",
+  "submittedAt": "2026-12-21T09:39:19.843Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 16,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 1503,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.Scanner;\npublic class Main {\npublic static void main (String[] args){\nScanner sc= new Scanner(System.in);\n ",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.ArrayDeque;\nimport java.util.Deque;\npublic class SyntaxValidator{\npublic static boolean is ValidExpression(String expression) {\nif (expression == null){\nreturn false;\n}\nDeque<Character> stack = new ArrayDeque<>();\nfir (int i=0; i<expression.length(); i++){\nchar ch = expression.charAt(i);\nif(ch == '(' || ch=='{' || ch=='[')\nstack.push(ch);\n} else if (ch==')' ||ch=='}' || ch==']'){\nif (stack.isEmpty()){",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "8b3dda3e-6d94-42cc-ac93-0fb2179f8149",
+  "filePath": "submissions/2026-12-21/23RP1A7327_8b3dda3e-6d94-42cc-ac93-0fb2179f8149.json",
+  "serverReceivedAt": "2026-12-21T09:39:21.445Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
