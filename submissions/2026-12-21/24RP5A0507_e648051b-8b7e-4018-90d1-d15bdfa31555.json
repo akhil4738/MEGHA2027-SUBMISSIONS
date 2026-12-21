@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "studentName": "K Yamini",
+  "studentId": "24RP5A0507",
+  "submittedAt": "2026-12-21T09:44:17.865Z",
+  "totalMarks": 0,
+  "maximumMarks": 30,
+  "attemptedQuestions": 3,
+  "violations": 9,
+  "automaticSubmission": false,
+  "timeAllowedMinutes": 45,
+  "timeRemainingSeconds": 587,
+  "answers": [
+    {
+      "questionId": "JAVA001",
+      "title": "Smart City Traffic Monitoring",
+      "sourceCode": "import java.util.scanner;\npublic class Main {\n public static void main(String[]args) {\nScanner sc=new Scanner(System.in);\nint n=nextInt();\nint[][]a=new int[n][n];\nint sum=0;\nfor(int i=0;i<n;i++){\nfor(int j=0;j<n;j++){\na[i][j]=sc.nextInt();\n}\n}\nfor(int i=0;i<n;i++){\nsum=sum+a[i][j];\n}\nsystem.out.println(sum);\n}\n}\n\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA002",
+      "title": "Employee Shift Rotation",
+      "sourceCode": "import java.util.scanner;\npublic class Main{\npublic static void main\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    },
+    {
+      "questionId": "JAVA003",
+      "title": "Code Editor Syntax Validator",
+      "sourceCode": "import java.util.Scanner;\npublic class Main{\npublic static void main(String[]args){\n",
+      "demoMarks": 0,
+      "maximumMarks": 10,
+      "testsPassed": 0,
+      "totalTests": 0
+    }
+  ],
+  "examId": "JAVA_EXAM_DEFAULT",
+  "submissionId": "e648051b-8b7e-4018-90d1-d15bdfa31555",
+  "filePath": "submissions/2026-12-21/24RP5A0507_e648051b-8b7e-4018-90d1-d15bdfa31555.json",
+  "serverReceivedAt": "2026-12-21T09:44:19.168Z",
+  "submissionStatus": "RECEIVED",
+  "evaluation": {
+    "status": "PENDING",
+    "marks": null,
+    "maxMarks": null,
+    "feedback": ""
+  }
+}
